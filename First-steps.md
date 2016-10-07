@@ -43,20 +43,7 @@ Three cases may happen with this function:
 
 What information may be received with `LocusInfo` object? Best to check current [source file](https://github.com/asamm/locus-api/blob/master/locus-api-android/src/main/java/locus/api/android/utils/LocusInfo.java).
 
-## Special tools
+## Where to next?
 
-### Check all available Locus applications
-
-In case, you wants to offer work with some special Locus version or just to prevent some problems, you may check all available Locus API compatible applications in users devices
-
-```
-List<LocusUtils.LocusVersion> apps = LocusUtils.getAvailableVersions(context);
-```
-
-### Fast work with certain version after receiving intent
-
-Since Locus version 279, all intents that Locus send contains it's `packageName`, so you may use
-```
-LocusUtils.LocusVersion lv = LocusUtils.createLocusVersion(context, intent);
-```
-to immediately construct required `LocusVersion` from received intent.
+* check [basic tasks](https://github.com/asamm/locus-api/wiki/Common-simple-tasks) that may be useful at start
+* TODO
