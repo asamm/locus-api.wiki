@@ -1,6 +1,6 @@
-## LocusVersion - is Locus installed?
+## LocusVersion
 
-Before you start work with Locus Map application, first necessary step is to get information about installed Locus app(s).
+Before you start work with Locus Map application, first necessary step is to get information about installed Locus app(s) - basic question **is Locus installed?**
 
 Object that transport these data, is called `LocusUtils.LocusVersion`. To get valid `LocusVersion` object, use
 
@@ -16,7 +16,7 @@ if (activeLocus == null) {
 
 `LocusUtils.LocusVersion` is core object that will be used in most of API features, so keep it easily available.
 
-## LocusInfo - get basic information
+## LocusInfo
 
 In many situations (state of Locus, working with file system, formatting values for user, some tasks around geocaching, etc.), may be useful to get move information about active Locus version.
 
