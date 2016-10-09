@@ -10,11 +10,11 @@ For communication may be used local [issue tracker](https://github.com/asamm/loc
 
 Enjoy Locus API and do not forget to write us about your new amazing add-ons/co-apps.
 
-## Application that already integrates Locus API
+## Locus Map add-ons (independent developers)
 
 ### TODO
 
-## Asamm team add-ons, that may also serve as samples
+## Locus Map add-ons (Asamm team)
 
 | Name | Source/license | Download  |
 |:------------- |:-------------:|:-----:|
