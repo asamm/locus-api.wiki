@@ -1,0 +1,18 @@
+* Basics
+  * [Tips for developers](https://github.com/asamm/locus-api/wiki/Tips-for-developers)
+  * [Public intents](https://github.com/asamm/locus-api/wiki/Public-Intents)
+  * [Addon is ready, what next?](https://github.com/asamm/locus-api/wiki/Addon-is-ready,-what-next%3F)
+
+* Using API
+  * [Adding Locus API to project](https://github.com/asamm/locus-api/wiki/Adding-Locus-API-to-project)
+  * [First steps](https://github.com/asamm/locus-api/wiki/First-steps)
+  * [Common simple tasks](https://github.com/asamm/locus-api/wiki/Common-simple-tasks)
+  * [Formatting units](https://github.com/asamm/locus-api/wiki/Formatting-units)
+
+* Work with points/tracks
+  * [Display points on map](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map)
+
+* Advanced features
+  * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
+  * [Periodic updates](https://github.com/asamm/locus-api/wiki/Periodic-updates)
+  * [Routing service](https://github.com/asamm/locus-api/wiki/Routing-service)
