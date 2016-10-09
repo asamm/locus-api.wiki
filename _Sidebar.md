@@ -11,6 +11,7 @@
 
 * Work with points/tracks
   * [Display points on map](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map)
+  * [Advanced point handling](https://github.com/asamm/locus-api/wiki/Advanced-point-handling)
   * [Custom styles](https://github.com/asamm/locus-api/wiki/Custom-styles)
 
 * Advanced features
