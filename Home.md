@@ -10,17 +10,44 @@ For communication may be used local [issue tracker](https://github.com/asamm/loc
 
 Enjoy Locus API and do not forget to write us about your new amazing add-ons/co-apps.
 
-## Locus Map add-ons (independent developers)
+## Add-ons (independent developers)
 
-### TODO
+| Name | Source/license | More |
+|:------------- |:-------------:|:-----:|
+| Locus Addon FieldNotes | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.yard.android.locus.addon.fieldnotes) |
+| Freemap.sk addon for Locus | closed | [Google Play](https://play.google.com/store/apps/details?id=sk.freemap.locus.addon.routePlanner) |
+| Locus addon - Geocaching4Locus | GNU/GPL, [source](https://github.com/arcao/Geocaching4Locus) | [homepage](https://geocaching4locus.eu/), [Google Play](https://play.google.com/store/apps/details?id=com.arcao.geocaching4locus) |
+| Locus - addon GeoGet Database | closed | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.geogetdatabase) |
+| Locus - addon GpsTrace | closed | [Google Play](https://play.google.com/store/apps/details?id=com.vsy.gpstrace4locus) |
+| Locus - addon GSAK Database | closed | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.gsakdatabase) |
+| Locus - addon GSAK Database | closed | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.gsakdatabase) |
+| HS-CAT | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.hsrs.hscat) |
+| Locus - multi cache solver | closed | [homepage](http://www.locus-solver.de/), [Google Play](https://play.google.com/store/apps/details?id=locus.addon.mcs) |
+| Locus - Addon New Cache Point | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.jerabekjakub.locusaddon.newgeocachepoint) |
+| Locus - addon Parcel Info | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.hsrs.parcelinfo) |
+| Locus - addon Pebble | closed | [Google Play](https://play.google.com/store/apps/details?id=com.gilisztaturmixgmail.locus_addon_pebble) |
+| Locus - Addon Satellite Images | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.jerabekjakub.locusaddon.offlinegooglemaps) |
+| Locus - add-on Wahoo RFLKT | GNU/GPL, [source](https://github.com/liskin/locus-rflkt-addon) | [Google Play](https://play.google.com/store/apps/details?id=cz.nomi.locusRflktAddon) |
+| Locus Addon WptTools | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.yard.android.locus.addon.wpttools) |
 
-## Locus Map add-ons (Asamm team)
+## Co-apps (independent developers)
 
-| Name | Source/license | Download  |
+Applications that use Locus API (but still works separately) or communicate with Locus by Locus API intents.
+
+| Name | Source/license | More |
+|:------------- |:-------------:|:-----:|
+| c:geo | Apache 2.0, [source](https://github.com/cgeo/cgeo) | [homepage](http://www.cgeo.org/), [Google Play](https://play.google.com/store/apps/details?id=cgeo.geocaching) |
+| GPS Averaging | Apache 2.0, [source](https://github.com/davidvavra/GPS-Averaging) | [Google Play](https://play.google.com/store/apps/details?id=org.destil.gpsaveraging) |
+| POI pocket | closed | [homepage](http://www.poipocket.com/) [Google Play](https://play.google.com/store/apps/details?id=com.las.poipocket) |
+| WhereYouGo | GNU/GPL, [source](https://github.com/biylda/WhereYouGo) | [Google Play](https://play.google.com/store/apps/details?id=menion.android.whereyougo) |
+
+## Add-ons (Asamm team)
+
+| Name | Source/license | More |
 |:------------- |:-------------:|:-----:|
 | Locus Map - add-on Augmented Reality | GNU/GPL, [source](https://github.com/asamm/locus-addon-augmented-reality) | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.ar) |
-| Locus Map - add-on Contacts | Closed | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.contacts) |
+| Locus Map - add-on Contacts | closed | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.contacts) |
 | Locus Map - add-on GraphHopper | GNU/GPL, [source](https://github.com/asamm/locus-addon-graphhopper) | not published |
-| Locus Map - add-on Munzee | Closed | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.munzee) |
+| Locus Map - add-on Munzee | closed | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.munzee) |
 | Locus Map - add-on SmartWatch2 | GNU/GPL, [source](https://github.com/asamm/locus-addon-smartwatch2) | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.smartwatch2) |
 | Locus Map - add-on Wearables | GNU/GPL, [source](https://github.com/asamm/locus-addon-wearables) | not published |
