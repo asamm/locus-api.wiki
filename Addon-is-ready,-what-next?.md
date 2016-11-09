@@ -29,7 +29,7 @@ With these information we may add your add-on to the list directly in Locus Map 
 
 In the end of your text (listing), add
 
-**(Add-on for application Locus Map)[https://play.google.com/store/search?q=Add-on%20for%20application%20Locus%20Map]**
+**[Add-on for application Locus Map](https://play.google.com/store/search?q=Add-on%20for%20application%20Locus%20Map)**
 
 Because this text is searched directly from Locus when users search for more add-ons!
 
