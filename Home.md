@@ -20,7 +20,6 @@ Enjoy Locus API and do not forget to write us about your new amazing add-ons/co-
 | Locus - addon GeoGet Database | closed | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.geogetdatabase) |
 | Locus - addon GpsTrace | closed | [Google Play](https://play.google.com/store/apps/details?id=com.vsy.gpstrace4locus) |
 | Locus - addon GSAK Database | closed | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.gsakdatabase) |
-| Locus - addon GSAK Database | closed | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.gsakdatabase) |
 | HS-CAT | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.hsrs.hscat) |
 | Locus - multi cache solver | closed | [homepage](http://www.locus-solver.de/), [Google Play](https://play.google.com/store/apps/details?id=locus.addon.mcs) |
 | Locus - Addon New Cache Point | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.jerabekjakub.locusaddon.newgeocachepoint) |
