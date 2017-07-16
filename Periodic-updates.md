@@ -4,59 +4,55 @@ Function called Periodic updates is one of most powerful tools of Locus API. Sho
 
 Nice sample how periodic updates works is in [Dashboard sample](https://github.com/asamm/locus-api/blob/master/locus-api-android-sample/src/main/java/com/asamm/locus/api/sample/ActivityDashboard.java).
 
-### 1. prepare `UpdateHandler`
-`PeriodicUpdatesHandler` is a class that will handle received intents from Locus application and prepare necessary object for further processing without need to worry about content of intents.
+### 1. prepare `BroadcastReceiver`
+Periodic updates are based on receiving intents over [BroadcastReceiver](https://developer.android.com/reference/android/content/BroadcastReceiver.html), so we need to initialize receiver for this at first. Class that extends `BroadcastReceiver` must be registered in your manifest.xml file in all cases. You cannot define new instance of receiver on runtime.
+
+Receiver must have defined filter `locus.api.android.ACTION_PERIODIC_UPDATE` to received `UpdateContainers`.
+
+Sample implementation with correct used `PeriodicUpdatesHandler`:
 
 ```
-private PeriodicUpdatesHandler.OnUpdate updateHandler =
-        new PeriodicUpdatesHandler.OnUpdate() {
+public class PeriodicUpdateReceiver extends BroadcastReceiver {
+
+    @Override
+    public void onReceive(Context context, Intent intent) {
+	// prepare custom update listener ( maybe defined as global variable )
+	PeriodicUpdatesHandler.OnUpdate onUpdateListener = new PeriodicUpdatesHandler.OnUpdate() {
+
+            @Override
+            public void onIncorrectData() {...}
 
             @Override
             public void onUpdate(LocusVersion locusVersion, UpdateContainer update) {
                 // we have valid container, let's perform some tasks now
             }
+        };
 
-            @Override
-            public void onIncorrectData() {}
-};
-```
-
-### 2. prepare `BroadcastReceiver`
-Periodic updates are based on receiving intents over [BroadcastReceiver](https://developer.android.com/reference/android/content/BroadcastReceiver.html), so we need to initialize receiver for this at first.
-
-```
-BroadcastReceiver receiver = new BroadcastReceiver() {
-
-    @Override
-    public void onReceive(Context context, Intent intent) {
-        if (isFinishing()) {
-            return;
-        }
-
-        // handle received data
+        // let handler handle received intent
         PeriodicUpdatesHandler.getInstance().onReceive(
-                ActivityDashboard.this,
-                intent, updateHandler);
+                context, intent, onUpdateListener);
     }
 };
 ```
 
-### 3. Register `BroadcastReceiver`
-
-We have prepared received, just register it in your context.
-
-```
-IntentFilter filter = new IntentFilter(LocusConst.ACTION_PERIODIC_UPDATE);
-context.registerReceiver(receiver, filter);
-```
-
-### 4. Unregister `BroadcastReceiver`
-
-When you are done, do not forget to unregister your receiver
+### 2. Register `BroadcastReceiver`
+It is necessary to register receiver in your `manifest.xml` file also with necessary `intent-filter`, like:
 
 ```
-context.unregisterReceiver(receiver);
+<receiver
+        android:name=".receivers.PeriodicUpdateReceiver">
+
+    <intent-filter>
+        <action
+            android:name="locus.api.android.ACTION_PERIODIC_UPDATE"/>
+
+    </intent-filter>
+</receiver>
 ```
+
+### 3. Handle data
+
+All is now correctly set, so let's handle received data in `onUpdate` method of `PeriodicUpdatesHandler.OnUpdate` class used in first step.
 
 ## FAQ
 
@@ -67,13 +63,14 @@ To receive PeriodicUpdates it is necessary that
 1. Locus is running - [check it](https://github.com/asamm/locus-api/wiki/Common-simple-tasks#is-locus-running)
 2. Periodic updates are enabled - with [known LocusInfo](https://github.com/asamm/locus-api/wiki/First-steps#locusinfo) object, simply use `locusInfo.isPeriodicUpdatesEnabled()`
 
-### Start application automatically with start of Locus?
+### Start receiver manually only when needed?
 
 Sure, it is possible. You may define your BroadcastReceiver as class registered in your `manifest.xml` file, like this
 
 ```
 <receiver 
-    android:name=".receivers.PeriodicUpdateReceiver">
+    android:name=".receivers.PeriodicUpdateReceiver"
+    enabled="false">
 
     <intent-filter>
         <action 
@@ -81,10 +78,7 @@ Sure, it is possible. You may define your BroadcastReceiver as class registered 
     </intent-filter>
 </receiver>
 ```
-With this statically define receiver, everytime Locus application starts broadcasting events, your receiver will be notified about it.
 
-### Enable/disable static receiver
+With this setup, statically define receiver won't receive updates. This is very useful, method that may be used for cases when you wants to let user decide if he wants to react with your application on broadcasts.
 
-You may also use combination of statically defined receiver (in `manifest.xml` file) that is disabled by default and enabled only when needed. This is very useful method that may be used for cases when you wants to let user decide if he wants to react with your application on broadcasts.
-
-For this, you may use `ActionTools.enablePeriodicUpdatesReceiver()` and `ActionTools.disablePeriodicUpdatesReceiver()` functions of Locus API.
+To enable it, use `ActionTools.enablePeriodicUpdatesReceiver()` and `ActionTools.disablePeriodicUpdatesReceiver()` functions of Locus API.
