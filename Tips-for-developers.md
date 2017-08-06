@@ -16,6 +16,16 @@ OpenRouteService is another routing service based on OpenStreetMaps project.
 * [Wiki documentation](http://wiki.openstreetmap.org/wiki/OpenRouteService)
 * Locus forum - [discussion](http://forum.locusmap.eu/index.php?topic=3827)
 
+## Security application as alert in case of crash
+
+Inspired by [topic on help desk](http://help.locusmap.eu/topic/alert-in-case-of-crash-bike-not-app#comment-43227).
+
+When device "feel" high stress (from g-sensor) or weird side position, and in few seconds speed drops to zero, app should show pop-up windows with alert which user can cancel in 30-60 seconds by long press of special button. If user didn’t react - device will send message to predefined contacts with alert and current position of user.
+
+In [this video](https://youtu.be/OiALryHwCxc) - it is shown how it works in Garmin (as You see - device will also generate sound alert) 
+
+Feature may be implemented as add-on automatically working together with active Locus Map, but also as separate application independent on any other navigation application.
+
 ## AIS/NMEA for the sea sailors
 
 The Automatic Identification System (AIS) is an automatic tracking system used on ships and by vessel traffic services (VTS) for identifying and locating vessels by electronically exchanging data with other nearby ships, AIS base stations, and satellites. When satellites are used to detect AIS signatures then the term Satellite-AIS (S-AIS) is used. AIS information supplements marine radar, which continues to be the primary method of collision avoidance for water transport.
