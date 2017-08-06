@@ -16,7 +16,7 @@ OpenRouteService is another routing service based on OpenStreetMaps project.
 * [Wiki documentation](http://wiki.openstreetmap.org/wiki/OpenRouteService)
 * Locus forum - [discussion](http://forum.locusmap.eu/index.php?topic=3827)
 
-## Security application as alert in case of crash
+## Security application as "Alert in case of crash"
 
 Inspired by [topic on help desk](http://help.locusmap.eu/topic/alert-in-case-of-crash-bike-not-app#comment-43227).
 
