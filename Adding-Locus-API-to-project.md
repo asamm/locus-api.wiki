@@ -38,7 +38,7 @@ dependencies {
 
 #### Using global parameters
 _Locus API Sample_ application (and also add-ons we publish) warn about missing parameters. 
-All parameters needed to sign app, into gradle.properties file in users home directory as follows:
+All parameters needed to sign app, into *gradle.properties* file in `~/.gradle` directory as follows:
 
 ```
 # Setup signing by DEBUG certificate
@@ -54,7 +54,7 @@ SIGN_RELEASE_KEY_ALIAS = key_alias
 SIGN_RELEASE_KEY_PASSWORD = key_password
 ```
 
-All parameters needed to work with project, into gradle.properties file in root of project directory as follows:
+All parameters needed to work with project, into *gradle.properties* file in root of project directory as follows:
 ```
 # Base compile parameters
 # https://developer.android.com/studio/releases/build-tools.html
