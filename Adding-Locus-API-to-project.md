@@ -8,12 +8,12 @@ Suggested developing tool: _Android Studio_
 
 ### Using Locus API as dependency
 
-- in most cases, using Locus API available over Maven should be perfect for you. To do it, open build.gradle file of your module and add dependency to Locus API
+- in most cases, using Locus API available over Maven should be perfect for you. To do it, open build.gradle file of your module (not the root build.gradle) and add dependency to Locus API
 
 ```
 dependencies {
     // get locus API
-    compile 'com.asamm:locus-api-android:0.2.6'
+    compile 'com.asamm:locus-api-android:0.2.13'
 }
 ```
 
@@ -37,27 +37,32 @@ dependencies {
 ```
 
 #### Using global parameters
-_Locus API Sample_ application may warn about missing parameters. We use method when all necessary and common parameters are defined in **root**! `build.gradle` file as follows:
+_Locus API Sample_ application (and also add-ons we publish) warn about missing parameters. 
+All parameters needed to sign app, into gradle.properties file in users home directory as follows:
 
 ```
-// define global parameters
-ext {
-    compileSdkVersion = 23
-    buildToolsVersion = '23.0.1'
+# Setup signing by DEBUG certificate
+SIGN_DEBUG_STORE_FILE = 'path to debug keystore'
+SIGN_DEBUG_STORE_PASSWORD = android
+SIGN_DEBUG_KEY_ALIAS = androiddebugkey
+SIGN_DEBUG_KEY_PASSWORD = android
 
-    // define default parameters
-    minSdkVersion = 15
-    targetSdkVersion = 23
+# Setup signing by RELEASE certificate
+SIGN_RELEASE_STORE_FILE = 'path to release keystore'
+SIGN_RELEASE_STORE_PASSWORD = password
+SIGN_RELEASE_KEY_ALIAS = key_alias
+SIGN_RELEASE_KEY_PASSWORD = key_password
+```
 
-    // signing of release version
-    signDebugPath = 'absolute path to debug keystore'
-    signDebugPassword = 'android'
-    signDebugKeyAlias = 'androiddebugkey'
-    signDebugKeyPassword = 'android'
+All parameters needed to work with project, into gradle.properties file in root of project directory as follows:
+```
+# Base compile parameters
+# https://developer.android.com/studio/releases/build-tools.html
+PARAM_COMPILE_SDK_VERSION = 26
+PARAM_BUILD_TOOLS_VERSION = 27.0.1
+PARAM_MIN_SDK_VERSION = 15
+PARAM_TARGET_SDK_VERSION = 25
 
-    signReleasePath = 'absolute path to release keystore'
-    signReleasePassword = 'password'
-    signReleaseKeyAlias = 'key alias'
-    signReleaseKeyPassword = 'key password'
-}
+# Libraries
+LIB_ANDROID_SUPPORT = 27.0.0
 ```
