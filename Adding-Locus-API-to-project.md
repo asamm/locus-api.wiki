@@ -13,7 +13,7 @@ Suggested developing tool: _Android Studio_
 ```
 dependencies {
     // get locus API
-    compile 'com.asamm:locus-api-android:0.2.13'
+    compile 'com.asamm:locus-api-android:[latest]'
 }
 ```
 
