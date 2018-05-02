@@ -1,6 +1,7 @@
 * Basics
   * [Tips for developers](https://github.com/asamm/locus-api/wiki/Tips-for-developers)
   * [Public intents](https://github.com/asamm/locus-api/wiki/Public-Intents)
+  * [Public broadcasts](https://github.com/asamm/locus-api/wiki/Public-Broadcasts)
   * [Addon is ready, what next?](https://github.com/asamm/locus-api/wiki/Addon-is-ready,-what-next%3F)
 
 * Using API
