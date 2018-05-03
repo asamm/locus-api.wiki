@@ -76,17 +76,17 @@ Samples below show parameters that needs to be defined for custom `intents` or f
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
-_extra_: `{ map_zoom: { action: "+" } }`
+_extra_: `tasks: { map_zoom: { action: "+" } }`
 
 ### Move with map
 to right and bottom by 25% of screen
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
-_extra_: `{ map_move_x: { value: 25, unit: "%" }, map_move_y: { value: 25, unit: "%" } }`
+_extra_: `tasks: { map_move_x: { value: 25, unit: "%" }, map_move_y: { value: 25, unit: "%" } }`
 
 ### Start track recording
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
-_extra_: `{ track_record: { action: "start", name: "Hiking" } }`
+_extra_: `tasks: { track_record: { action: "start", name: "Hiking" } }`
