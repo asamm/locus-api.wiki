@@ -62,6 +62,8 @@ Every single task may have defined only single `action` parameter with aditional
     * stop track recording, optionally with automatic save of track
 * `action: "pause"`
     * pause active track recording
+* `action: "toggle"`
+    * only work if recording is started. If recording is `running`, pause it, otherwise if is `paused`, un-pause it
 * `action: "add_wpt"`
   * `name: "Point name"` (optional)
   * `auto_save: [true,false]` (optional)
