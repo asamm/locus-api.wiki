@@ -2,6 +2,8 @@
 
 [Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between own components) piece of information bundled in [Intent] object. Mechanism how are data send is called broadcasting.
 
+[Samples](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts)#samples) at bottom.
+
 ## How to
 
 Locus Map since version 3.31 supports the new bunch of commands, that are received as Broadcast intent with defined tasks & actions to do. 
