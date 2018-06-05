@@ -107,7 +107,9 @@ Add waypoint to current active recording. Extra parameters are optional and may 
 Samples below show parameters that need to be defined for custom `intents` or for example for **Tasker** application. All intents need to be sent as `broadcasts` (in **Tasker** defined as `Broadcast Receiver`).
 
 Intent may have also defined package parameter that say "which application should receive it". In case, you use Locus Map Free (Beta) and Locus Map Pro at once, it is necessary to set this parameter too, if you want to test it in the specific application.
+
 _Locus Map Free (Beta)_: `menion.android.locus`
+
 _Locus Map Pro_: `menion.android.locus.pro`
 
 ### Zoom in map
