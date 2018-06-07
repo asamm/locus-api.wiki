@@ -28,6 +28,30 @@ Disable map centering.
 
 Toggle map centering.
 
+### `live_tracking_asamm`
+
+* `action: start`
+* `name: "Name of configuration"` (optional)
+
+Start Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+
+* `action: stop`
+* `name: "Name of configuration"` (optional)
+
+Stop Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+
+### `live_tracking_custom`
+
+* `action: start`
+* `name: "Name of configuration"` (optional)
+
+Start custom based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+
+* `action: stop`
+* `name: "Name of configuration"` (optional)
+
+Stop custom based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+
 ### `map_move_x`
 
 * `value: [+,-]X`
@@ -62,7 +86,15 @@ Zoom to certain value (in range `[1-26]`)
 
 Open app main menu.
 
+### `preset`
+
+* `action: "start"`
+* `name: "Name of preset"`
+
+Activate certain preset defined by it's name.
+
 ### `screen_on_off`
+
 * `action: "on"`
 
 Turn screen on.
@@ -80,7 +112,7 @@ Toggle screen on/off state.
 * `action: "start"`
 * `name: "My profile"` (optional)
 
-Start track recording, optionally with certain profile defined by `name`
+Start track recording, optionally with certain profile defined by `name` (won't start if named profile does not exists).
 
 * `action: "stop"`
 * `name: "My profile"` (optional)
