@@ -112,7 +112,7 @@ Toggle screen on/off state.
 * `action: "start"`
 * `name: "My profile"` (optional)
 
-Start track recording, optionally with certain profile defined by `name` (won't start if named profile does not exists).
+Check if optional `name` is defined. If so, try to set recording profile with the same name. In case of fail, ends this task. As the second step, start recording if it's not currently running.
 
 * `action: "stop"`
 * `name: "My profile"` (optional)
