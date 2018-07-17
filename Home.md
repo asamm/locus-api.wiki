@@ -46,9 +46,9 @@ Applications that use Locus API (but still works separately) or communicate with
 
 | Name | Source/license | More |
 |:------------- |:-------------:|:-----:|
-| Locus Map - add-on Augmented Reality | GNU/GPL, [source](https://github.com/asamm/locus-addon-augmented-reality) | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.ar) |
-| Locus Map - add-on Contacts | closed | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.contacts) |
-| Locus Map - add-on GraphHopper | GNU/GPL, [source](https://github.com/asamm/locus-addon-graphhopper) | not published |
-| Locus Map - add-on Munzee | closed | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.munzee) |
-| Locus Map - add-on SmartWatch2 | GNU/GPL, [source](https://github.com/asamm/locus-addon-smartwatch2) | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.smartwatch2) |
-| Locus Map - add-on Wearables | GNU/GPL, [source](https://github.com/asamm/locus-addon-wearables) | not published |
+| Augmented Reality for Locus Map | GNU/GPL, [source](https://github.com/asamm/locus-addon-augmented-reality) | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.ar) |
+| Contacts for Locus Map | closed | [Google Play](https://play.google.com/store/apps/details?id=menion.android.locus.addon.contacts) |
+| GraphHopper for Locus Map | GNU/GPL, [source](https://github.com/asamm/locus-addon-graphhopper) | not published |
+| Munzee for Locus Map | closed | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.munzee) |
+| SmartWatch2 for Locus Map | GNU/GPL, [source](https://github.com/asamm/locus-addon-smartwatch2) | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.smartwatch2) |
+| Wear for Locus Map | GNU/GPL, [source](https://github.com/asamm/locus-addon-wearables) | not published |
