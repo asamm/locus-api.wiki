@@ -31,17 +31,6 @@ Enjoy Locus API and do not forget to write us about your new amazing add-ons/co-
 | Locus - add-on Wahoo RFLKT | GNU/GPL, [source](https://github.com/liskin/locus-rflkt-addon) | [Google Play](https://play.google.com/store/apps/details?id=cz.nomi.locusRflktAddon) |
 | Locus Addon WptTools | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.yard.android.locus.addon.wpttools) |
 
-## Co-apps (independent developers)
-
-Applications that use Locus API (but still works separately) or communicate with Locus by Locus API intents.
-
-| Name | Source/license | More |
-|:------------- |:-------------:|:-----:|
-| c:geo | Apache 2.0, [source](https://github.com/cgeo/cgeo) | [homepage](http://www.cgeo.org/), [Google Play](https://play.google.com/store/apps/details?id=cgeo.geocaching) |
-| GPS Averaging | Apache 2.0, [source](https://github.com/davidvavra/GPS-Averaging) | [Google Play](https://play.google.com/store/apps/details?id=org.destil.gpsaveraging) |
-| POI pocket | closed | [homepage](http://www.poipocket.com/) [Google Play](https://play.google.com/store/apps/details?id=com.las.poipocket) |
-| WhereYouGo | GNU/GPL, [source](https://github.com/biylda/WhereYouGo) | [Google Play](https://play.google.com/store/apps/details?id=menion.android.whereyougo) |
-
 ## Add-ons (Asamm team)
 
 | Name | Source/license | More |
@@ -52,3 +41,14 @@ Applications that use Locus API (but still works separately) or communicate with
 | Munzee for Locus Map | closed | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.munzee) |
 | SmartWatch2 for Locus Map | GNU/GPL, [source](https://github.com/asamm/locus-addon-smartwatch2) | [Google Play](https://play.google.com/store/apps/details?id=com.asamm.locus.addon.smartwatch2) |
 | Wear for Locus Map | GNU/GPL, [source](https://github.com/asamm/locus-addon-wearables) | not published |
+
+## Co-apps (independent developers)
+
+Applications that use Locus API (but still works separately) or communicate with Locus by Locus API intents.
+
+| Name | Source/license | More |
+|:------------- |:-------------:|:-----:|
+| c:geo | Apache 2.0, [source](https://github.com/cgeo/cgeo) | [homepage](http://www.cgeo.org/), [Google Play](https://play.google.com/store/apps/details?id=cgeo.geocaching) |
+| GPS Averaging | Apache 2.0, [source](https://github.com/davidvavra/GPS-Averaging) | [Google Play](https://play.google.com/store/apps/details?id=org.destil.gpsaveraging) |
+| POI pocket | closed | [homepage](http://www.poipocket.com/) [Google Play](https://play.google.com/store/apps/details?id=com.las.poipocket) |
+| WhereYouGo | GNU/GPL, [source](https://github.com/biylda/WhereYouGo) | [Google Play](https://play.google.com/store/apps/details?id=menion.android.whereyougo) |
