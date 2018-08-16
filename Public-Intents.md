@@ -8,6 +8,12 @@ Locus Map currently supports a few actions that may help you control Locus from 
 
 Otherwise, use Tasker or any other application, and use definitions below:
 
+Note: intent may have also defined package parameter that say "which application should receive it". In case, you use Locus Map Free (Beta) and Locus Map Pro at once, or in case of target platform **Android 8+,** it is necessary to set this parameter too.
+
+_Locus Map Free (Beta)_: `menion.android.locus`
+
+_Locus Map Pro_: `menion.android.locus.pro`
+
 ## Intents
 
 ### Track record
