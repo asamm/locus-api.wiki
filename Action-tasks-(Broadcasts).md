@@ -91,7 +91,17 @@ Open app main menu.
 * `action: "start"`
 * `name: "Name of preset"`
 
-Activate certain preset defined by it's name.
+Activate certain preset defined by its name.
+
+### `screen_lock`
+
+* `action: "on"`
+
+Enable screen lock on main screen.
+
+* or `action: "off"`
+
+Disable screen lock on main screen.
 
 ### `screen_on_off`
 
