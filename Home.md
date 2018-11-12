@@ -19,9 +19,9 @@ Enjoy Locus API and do not forget to write us about your new amazing add-ons/co-
 | Freemap.sk addon for Locus | closed | [Google Play](https://play.google.com/store/apps/details?id=sk.freemap.locus.addon.routePlanner) |
 | Locus Map - add-on Geocaching4Locus | GNU/GPL, [source](https://github.com/arcao/Geocaching4Locus) | [homepage](https://geocaching4locus.eu/), [Google Play](https://play.google.com/store/apps/details?id=com.arcao.geocaching4locus) |
 | Locus - addon GeoGet Database | WTFPL [source](https://github.com/JerabekJakub/LocusAddonGeogetDatabase) | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.geogetdatabase) |
-| Locus - addon GpsTrace | closed | [Google Play](https://play.google.com/store/apps/details?id=com.vsy.gpstrace4locus) |
+| ~~Locus - addon GpsTrace~~ | closed | [Google Play](https://play.google.com/store/apps/details?id=com.vsy.gpstrace4locus) |
 | Locus - addon GSAK Database | WTFPL, [source](https://github.com/hulmgulm/LocusAddonGsakDatabase) | [Google Play](https://play.google.com/store/apps/details?id=net.kuratkoo.locusaddon.gsakdatabase) |
-| HS-CAT | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.hsrs.hscat) |
+| ~~HS-CAT~~ | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.hsrs.hscat) |
 | Locus - multi cache solver | closed | [homepage](http://www.locus-solver.de/), [Google Play](https://play.google.com/store/apps/details?id=locus.addon.mcs) |
 | Locus - Addon New Cache Point | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.jerabekjakub.locusaddon.newgeocachepoint) |
 | Locus Map - add-on Opencaching4Locus | GNU/GPL, [source](https://github.com/arcao/Opencaching4Locus) | not published |
