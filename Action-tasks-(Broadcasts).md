@@ -14,6 +14,47 @@ Every single task may have defined only single `action` parameter with additiona
 
 ## Tasks
 
+### `function`
+
+* `value: "[name]"`
+
+Start certain "big" function (from internally defined functions, like these available for functions panel), defined by its unique text ID.
+
+*Possible values*:
+* `altitude_manager` : app altitude manager
+* `quick_action_menu` : action menu for fast access for predefined functions (since 3.36.0)
+* `screen_data` : screen with users points/tracks, opened on last visible tab
+* `screen_data_points` : screen with users points
+* `screen_data_tracks` : screen with users tracks
+* `screen_gps` : screen with GPS skyplot
+* `screen_map_items` : screen with "Map items" system
+* `screen_maps` : main app map manager
+* `screen_store` : Locus Store for download/purchase of additional content
+
+### `live_tracking_asamm`
+
+* `action: "start"`
+* `name: "Name of configuration"` (optional)
+
+Start Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+
+* `action: "stop"`
+* `name: "Name of configuration"` (optional)
+
+Stop Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+
+### `live_tracking_custom`
+
+* `action: "start"`
+* `name: "Name of configuration"` (optional)
+
+Start custom based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+
+* `action: "stop"`
+* `name: "Name of configuration"` (optional)
+
+Stop custom based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+
 ### `map_center`
 
 * `action: "on"`
@@ -27,30 +68,6 @@ Disable map centering.
 * `action: "toggle"`
 
 Toggle map centering.
-
-### `live_tracking_asamm`
-
-* `action: start`
-* `name: "Name of configuration"` (optional)
-
-Start Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
-
-* `action: stop`
-* `name: "Name of configuration"` (optional)
-
-Stop Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
-
-### `live_tracking_custom`
-
-* `action: start`
-* `name: "Name of configuration"` (optional)
-
-Start custom based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
-
-* `action: stop`
-* `name: "Name of configuration"` (optional)
-
-Stop custom based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
 ### `map_move_x`
 
