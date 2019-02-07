@@ -19,12 +19,19 @@ public override fun onCreate(savedInstanceState: Bundle?) {
 
     // check intent that started activity
     if (IntentHelper.isIntentTrackTools(intent)) {
+
+        // load whole track
         val track = IntentHelper.getTrackFromIntent(this, intent)
         if (track != null) {
             // we have try, have fun
         } else {
             // problem with loading of track
         }
+
+        // OR just obtain trackId value for post process
+        val trackId = IntentHelper.getItemId(intent)
+
+        ...
     }
 }
 ```
