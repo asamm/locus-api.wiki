@@ -6,14 +6,17 @@ Suggested developing tool: _Android Studio_
 
 ## Adding Locus API
 
-### Using Locus API as dependency
+### Using Locus API as the dependency
 
-- in most cases, using Locus API available over Maven should be perfect for you. To do it, open build.gradle file of your module (not the root build.gradle) and add dependency to Locus API
+- in most cases, using Locus API available over Maven should be perfect for you. To do it, open build.gradle file of your module (not the root build.gradle) and add dependency to Locus API. Do not forget also dependency on Kotlin runtime.
 
 ```
 dependencies {
+    // Kotlin
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:' + KOTLIN_VERSION
+
     // get locus API
-    compile 'com.asamm:locus-api-android:[latest]'
+    implementation 'com.asamm:locus-api-android:[latest]'
 }
 ```
 
@@ -28,11 +31,11 @@ include ':core:locus-api-android'
 include ':core:locus-api-android-sample'
 ```
 
-- add dependency as in first case, but now directly on downloaded _Locus API_ module
+- add dependency as in the first case, but now directly on downloaded _Locus API_ module
 ```
 dependencies {
     // use locus API
-    compile project(':core:locus-api-android')
+    implementation project(':core:locus-api-android')
 }
 ```
 
@@ -55,15 +58,4 @@ SIGN_RELEASE_KEY_ALIAS = key_alias
 SIGN_RELEASE_KEY_PASSWORD = key_password
 ```
 
-All parameters needed to work with project, place into *gradle.properties* file in root of project directory as follows:
-```
-# Base compile parameters
-# https://developer.android.com/studio/releases/build-tools.html
-PARAM_COMPILE_SDK_VERSION = 26
-PARAM_BUILD_TOOLS_VERSION = 27.0.1
-PARAM_MIN_SDK_VERSION = 15
-PARAM_TARGET_SDK_VERSION = 25
-
-# Libraries
-LIB_ANDROID_SUPPORT = 27.0.0
-```
+All parameters needed to work with project, place into *gradle.properties* file in the root of project directory as we did for our [main gradle.properties](https://github.com/asamm/locus-api/blob/master/gradle.properties) file.
