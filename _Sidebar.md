@@ -10,11 +10,14 @@
   * [Common simple tasks](https://github.com/asamm/locus-api/wiki/Common-simple-tasks)
   * [Formatting units](https://github.com/asamm/locus-api/wiki/Formatting-units)
 
-* Work with points/tracks
+* Work with points
   * [Display points on map](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map)
   * [Advanced point handling](https://github.com/asamm/locus-api/wiki/Advanced-point-handling)
   * [Custom styles](https://github.com/asamm/locus-api/wiki/Custom-styles)
+
+* Work with tracks
   * [Own function in Track screen](https://github.com/asamm/locus-api/wiki/Own-function-in-Track-screen)
+  * [Work with known track](https://github.com/asamm/locus-api/wiki/Work-with-known-track)
 
 * Advanced features
   * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
