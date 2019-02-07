@@ -53,20 +53,3 @@ A more thorough implementation might cover the following features:
 The last step might be:
 * calculate the possibility of a collision with one of the current ships (position and time of collision)
 * provide some filter functions to declutter the list of targets
-
-# Implemented
-
-## Panoramio
-
-**EDIT: feature already implemented directly in Locus Map application**
-
-Panoramio is a nice web service that collects images from all around the World together with their location. Thanks to their API it should be possible to create nice and simple add-on, that will display Panoramio images on a map. 
-
-**Where to start**
-* check [Panoramio API](http://www.panoramio.com/api/widget/api.html)
-* create basic add-on that will listen to [PeriodicUpdates]()
-* receiver of updates should fetch data over Panoramio API. From these data, create a list of waypoints and display these points on running Locus Map application.
-
-**Additional links**
-* [sample code](https://github.com/asamm/locus-api/blob/master/locus-api-android-sample/src/main/java/com/asamm/locus/api/sample/ActivityDashboard.java) for Periodic updates
-* [sample code](https://github.com/asamm/locus-api/blob/master/locus-api-android-sample/src/main/java/com/asamm/locus/api/sample/pages/PagePointsFragment.java) to display points in Locus Map
