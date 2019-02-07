@@ -1,4 +1,4 @@
-Expect [creating](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map#creating-single-point) and [displaying](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map#sending-data-to-locus) of points, Locus API offer some few very interesting options.
+Except [creating](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map#creating-single-point) and [displaying](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map#sending-data-to-locus) of points, Locus API offer some few very interesting options.
 
 ## OnClick callback
 
