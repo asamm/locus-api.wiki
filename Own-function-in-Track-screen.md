@@ -18,8 +18,8 @@ public override fun onCreate(savedInstanceState: Bundle?) {
     ...
 
     // check intent that started activity
-    if (ResponseHelper.isIntentTrackTools(intent)) {
-        val track = ResponseHelper.handleIntentTrackTools(this, intent)
+    if (IntentHelper.isIntentTrackTools(intent)) {
+        val track = IntentHelper.getTrackFromIntent(this, intent)
         if (track != null) {
             // we have try, have fun
         } else {
