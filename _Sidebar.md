@@ -5,7 +5,7 @@
   * [Addon is ready, what next?](https://github.com/asamm/locus-api/wiki/Addon-is-ready,-what-next%3F)
 
 * Using API
-  * [Adding Locus API to project](https://github.com/asamm/locus-api/wiki/Adding-Locus-API-to-project)
+  * [Installation](https://github.com/asamm/locus-api/wiki/Adding-Locus-API-to-project)
   * [First steps](https://github.com/asamm/locus-api/wiki/First-steps)
   * [Common simple tasks](https://github.com/asamm/locus-api/wiki/Common-simple-tasks)
   * [Formatting units](https://github.com/asamm/locus-api/wiki/Formatting-units)
