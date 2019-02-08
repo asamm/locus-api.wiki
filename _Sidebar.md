@@ -20,7 +20,9 @@
   * [Own function in Track screen](https://github.com/asamm/locus-api/wiki/Own-function-in-Track-screen)
   * [Work with known track](https://github.com/asamm/locus-api/wiki/Work-with-known-track)
 
-* Advanced features
+* Other/advanced features
+
+  * [App as location source](https://github.com/asamm/locus-api/wiki/App-as-location-source)
   * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
   * [Periodic updates](https://github.com/asamm/locus-api/wiki/Periodic-updates)
   * [Routing service](https://github.com/asamm/locus-api/wiki/Routing-service)
