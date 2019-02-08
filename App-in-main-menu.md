@@ -10,14 +10,6 @@ Locus Map has a huge list of various functions. Most of them are available in th
 </intent-filter>
 ```
 
-**1a.** Register intent-filter in your activity: appear in section "Add-ons".
-```
-<intent-filter>
-    <action android:name="locus.api.android.INTENT_ITEM_MAIN_FUNCTION" />
-    <category android:name="android.intent.category.DEFAULT" />
-</intent-filter>
-```
-
 
 **1b.** Register intent-filter in your activity: appear in section "Geocaching".
 ```
