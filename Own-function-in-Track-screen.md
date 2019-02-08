@@ -23,7 +23,7 @@ public override fun onCreate(savedInstanceState: Bundle?) {
         // load whole track
         val track = IntentHelper.getTrackFromIntent(this, intent)
         if (track != null) {
-            // we have try, have fun
+            // we have track, have fun
         } else {
             // problem with loading of track
         }
