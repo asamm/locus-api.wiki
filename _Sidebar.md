@@ -21,6 +21,7 @@
   * [Work with known track](https://github.com/asamm/locus-api/wiki/Work-with-known-track)
 
 * Other/advanced features
+  * [App in main menu](https://github.com/asamm/locus-api/wiki/App-in-main-menu)
   * [App as location source](https://github.com/asamm/locus-api/wiki/App-as-location-source)
   * [App as Search source](https://github.com/asamm/locus-api/wiki/App-as-Search-source)
   * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
