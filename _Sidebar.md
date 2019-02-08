@@ -11,6 +11,7 @@
   * [Formatting units](https://github.com/asamm/locus-api/wiki/Formatting-units)
 
 * Work with points
+  * [Own function in Point screen](https://github.com/asamm/locus-api/wiki/Own-function-in-Point-screen)
   * [Display points on map](https://github.com/asamm/locus-api/wiki/Display-points-on-a-map)
   * [Advanced point handling](https://github.com/asamm/locus-api/wiki/Advanced-point-handling)
   * [Custom styles](https://github.com/asamm/locus-api/wiki/Custom-styles)
