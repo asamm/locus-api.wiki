@@ -3,7 +3,7 @@ Thanks to this, when tapped your application receive full point object that user
 
 ### Workflow
 
-**1a.** Register intent-filter for your activity (for all points)
+**1a.** For all points: register intent-filter in your activity
 ```
 <intent-filter>
     <action android:name="locus.api.android.INTENT_ITEM_POINT_TOOLS" />
@@ -11,7 +11,7 @@ Thanks to this, when tapped your application receive full point object that user
 </intent-filter>
 ```
 
-**1b.** Register intent-filter for your activity (geocaches only)
+**1b.** For geocaches only: register intent-filter for your activity
 ```
 <intent-filter>
     <action android:name="locus.api.android.INTENT_ITEM_POINT_TOOLS" />
