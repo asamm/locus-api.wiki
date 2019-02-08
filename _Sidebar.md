@@ -22,6 +22,7 @@
 
 * Other/advanced features
   * [App as location source](https://github.com/asamm/locus-api/wiki/App-as-location-source)
+  * [App as Search source](https://github.com/asamm/locus-api/wiki/App-as-Search-source)
   * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
   * [Periodic updates](https://github.com/asamm/locus-api/wiki/Periodic-updates)
   * [Routing service](https://github.com/asamm/locus-api/wiki/Routing-service)
