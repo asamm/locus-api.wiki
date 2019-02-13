@@ -1,6 +1,6 @@
 ## Basic information
 
-[Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between own components) piece of information bundled in [Intent] object. Mechanism of how are data send is called broadcasting.
+[Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between own components) piece of information bundled in [Intent] object. Mechanism how are data send is called broadcasting.
 
 [Samples](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts)#samples) at bottom.
 
@@ -8,15 +8,15 @@
 
 Locus Map since version 3.31 supports the new bunch of commands, that are received as Broadcast intent with defined tasks & actions to do. 
 
-Every broadcast has to have defined `tasks` parameter with a well formatted JSON object. Tasks usually have other parameters. In most cases, it is `action` parameter that defined sub-action. More in the definition below.
+Every broadcast has to have defined `tasks` parameter with well formatted JSON object. Tasks usually have other parameters. In most cases, it is `action` parameter that defined sub-action. More in the definition below.
 
-Every single task may have defined only a single `action` parameter with additional extra parameters. List below display all available `tasks` and it's possible `actions`.
+Every single task may have defined only single `action` parameter with additional extra parameters. List below display all available `tasks` and it's possible `actions`.
 
 ## Tasks
 
 ### `function`
 
-* `"value": "[name]"`
+* `value: "[name]"`
 
 Start certain "big" function (from internally defined functions, like these available for functions panel), defined by its unique text ID.
 
@@ -33,133 +33,133 @@ Start certain "big" function (from internally defined functions, like these avai
 
 ### `live_tracking_asamm`
 
-* `"action": "start"`
-* `"name": "Name of configuration"` (optional)
+* `action: "start"`
+* `name: "Name of configuration"` (optional)
 
 Start Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
 
-* `"action": "stop"`
-* `"name": "Name of configuration"` (optional)
+* `action: "stop"`
+* `name: "Name of configuration"` (optional)
 
 Stop Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
 ### `live_tracking_custom`
 
-* `"action": "start"`
-* `"name": "Name of configuration"` (optional)
+* `action: "start"`
+* `name: "Name of configuration"` (optional)
 
 Start custom based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
 
-* `"action": "stop"`
-* `"name": "Name of configuration"` (optional)
+* `action: "stop"`
+* `name: "Name of configuration"` (optional)
 
 Stop custom based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
 ### `map_center`
 
-* `"action": "on"`
+* `action: "on"`
 
 Enable map centering.
 
-* `"action": "off"`
+* `action: "off"`
 
 Disable map centering.
 
-* `"action": "toggle"`
+* `action: "toggle"`
 
 Toggle map centering.
 
 ### `map_move_x`
 
-* `"value": [+,-]X`
-* `"unit": "[%,dp,px]"` (optional)
+* `value: [+,-]X`
+* `unit: "[%,dp,px]"` (optional)
 
 Move map in X-axis direction (`+` => right), by defined `X` value. Optional units modify `value`.
 
 ### `map_move_y`
 
-* `"value": [+,-]X`
-* `"unit": "[%,dp,px]"` (optional)
+* `value: [+,-]X`
+* `unit: "[%,dp,px]"` (optional)
 
 Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`.
 
 ### `map_zoom`
 
-* `"action": "+"`
+* `action: "+"`
 
 Perform zoom-in action.
 
-* `"action": "-"`
+* `action: "-"`
 
 Perform zoom-out action.
 
-* `"action": "value"`
+* `action: "value"`
 
 Zoom to certain value (in range `[1-26]`)
 
 ### `open`
 
-* `"action": "menu"`
+* `action: "menu"`
 
 Open app main menu.
 
 ### `preset`
 
-* `"action": "start"`
-* `"name": "Name of preset"`
+* `action: "start"`
+* `name: "Name of preset"`
 
 Activate certain preset defined by its name.
 
 ### `screen_lock`
 
-* `"action": "on"`
+* `action: "on"`
 
 Enable screen lock on main screen.
 
-* or `"action": "off"`
+* or `action: "off"`
 
 Disable screen lock on main screen.
 
 ### `screen_on_off`
 
-* `"action": "on"`
+* `action: "on"`
 
 Turn screen on.
 
-* or `"action": "off"`
+* or `action: "off"`
 
 Turn screen off.
 
-* or `"action": "toggle"`
+* or `action: "toggle"`
 
 Toggle screen on/off state.
 
 ### `track_record`
 
-* `"action": "start"`
-* `"name": "My profile"` (optional)
+* `action: "start"`
+* `name: "My profile"` (optional)
 
 Check if optional `name` is defined. If so, try to set recording profile with the same name. In case of fail, ends this task. As the second step, start recording if it's not currently running.
 
-* `"action": "stop"`
-* `"name": "My profile"` (optional)
-* `"auto_save": [true,false]` (optional)
+* `action: "stop"`
+* `name: "My profile"` (optional)
+* `auto_save: [true,false]` (optional)
 
 Stop track recording, optionally with automatic save of track. If `name` is also defined, recording will be stopped only in case, profile with same name is currently active.
 
-* `"action": "pause"`
-* `"name": "My profile"` (optional)
+* `action: "pause"`
+* `name: "My profile"` (optional)
 
 Pause active track recording. If `name` is also defined, recording will be paused only in case, profile with same name is currently active.
 
-* `"action": "toggle"`
+* `action: "toggle"`
 
 Only work if recording is started. If recording is `running`, pause it, otherwise if is `paused`, un-pause it.
 
-* `"action": "add_wpt"`
-* `"name": "Point name"` (optional)
-* `"auto_save": [true,false]` (optional)
-* `"action_after": "[audio,photo,video]"` (optional)
+* `action: "add_wpt"`
+* `name: "Point name"` (optional)
+* `auto_save: [true,false]` (optional)
+* `action_after: "[audio,photo,video]"` (optional)
 
 Add waypoint to current active recording. Extra parameters are optional and may predefine point `name`, allow to save point automatically and also allows to take an audio/photo/video point directly.
 
@@ -177,23 +177,17 @@ _Locus Map Pro_: `menion.android.locus.pro`
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
-_extra_: `"tasks": { "map_zoom": { "action": "+" } }`
+_extra_: `tasks: { map_zoom: { action: "+" } }`
 
 ### Move with map
 to right and bottom by 25% of screen
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
-_extra_: `"tasks": { "map_move_x": { "value": 25, "unit": "%" }, "map_move_y": { "value": 25, "unit": "%" } }`
+_extra_: `tasks: { map_move_x: { value: 25, unit: "%" }, map_move_y: { value: 25, unit: "%" } }`
 
 ### Start track recording
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
-_extra_: `"tasks": { "track_record": { "action": "start", "name": "Hiking" } }`
-
-### Start function
-
-_action_: `com.asamm.locus.ACTION_TASK`
-
-_extra_: `"tasks": { "function": { "value": "quick_action_menu" } }`
+_extra_: `tasks: { track_record: { action: "start", name: "Hiking" } }`
