@@ -191,3 +191,9 @@ _extra_: `tasks: { map_move_x: { value: 25, unit: "%" }, map_move_y: { value: 25
 _action_: `com.asamm.locus.ACTION_TASK`
 
 _extra_: `tasks: { track_record: { action: "start", name: "Hiking" } }`
+
+### Start function
+
+_action_: `com.asamm.locus.ACTION_TASK`
+
+_extra_: `tasks: { function: { value: "quick_action_menu" } }`
