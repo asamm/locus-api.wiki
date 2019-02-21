@@ -1,5 +1,5 @@
 ### FileProvider
-Since Android 5.0+, shading of content by directly sending absolute path to files is no longer possible. For sharing is now necessary to use a special version of contentProvider, so-called `[FileProvider](https://developer.android.com/reference/android/support/v4/content/FileProvider.html)`.
+Since Android 5.0+, shading of content by directly sending absolute path to files is no longer possible. For sharing is now necessary to use a special version of contentProvider, so-called [FileProvider](https://developer.android.com/reference/android/support/v4/content/FileProvider.html).
 
 ### Basic setup
 Steps below are used in sample API application, so feel free to use it as well for it's simplicity.
