@@ -9,9 +9,11 @@ The useful method of how to send data to Locus Map application may be over one o
 To achieve this, there are two options.
 
 1. Sending generic `VIEW` intent
+
 `ActionFiles.importFileSystem()` method send common `View` intent with define Uri to file and it's meta-type into the system, so other applications with registered `intent-filter` may handle this intent.
 
 2. Sending direct `VIEW` intent
+
 It is possible to skip dialog with supported applications and send the request directly to Locus Map app. For this, use `ActionFiles.importFileLocus()` function, where valid `LocusVersion` is an additional parameter.
 
 ### FileProvider
