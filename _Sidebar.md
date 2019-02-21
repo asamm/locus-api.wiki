@@ -26,6 +26,7 @@
   * [App as location source](https://github.com/asamm/locus-api/wiki/App-as-location-source)
   * [App as Search source](https://github.com/asamm/locus-api/wiki/App-as-Search-source)
   * [Pick location from Locus Map](https://github.com/asamm/locus-api/wiki/Pick-location-from-Locus-Map)
+  * [Send file to Locus Map](https://github.com/asamm/locus-api/wiki/Sending-file-to-Locus-Map)
   * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
   * [Periodic updates](https://github.com/asamm/locus-api/wiki/Periodic-updates)
   * [Routing service](https://github.com/asamm/locus-api/wiki/Routing-service)
