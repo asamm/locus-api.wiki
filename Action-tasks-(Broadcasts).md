@@ -73,15 +73,17 @@ Toggle map centering.
 
 * `value: [+,-]X`
 * `unit: "[%,dp,px]"` (optional)
+* `keep_centering: "[true/false]"` (optional)
 
-Move map in X-axis direction (`+` => right), by defined `X` value. Optional units modify `value`.
+Move map in X-axis direction (`+` => right), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
 ### `map_move_y`
 
 * `value: [+,-]X`
 * `unit: "[%,dp,px]"` (optional)
+* `keep_centering: "[true/false]"` (optional)
 
-Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`.
+Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
 ### `map_zoom`
 
@@ -108,7 +110,7 @@ Open app main menu.
 * `action: "start"`
 * `name: "Name of preset"`
 
-Activate certain preset defined by its name.
+Activate preset defined by its name.
 
 ### `screen_lock`
 
@@ -118,7 +120,7 @@ Enable screen lock on main screen.
 
 * or `action: "off"`
 
-Disable screen lock on main screen.
+Disable screen lock on the main screen.
 
 ### `screen_on_off`
 
@@ -139,22 +141,22 @@ Toggle screen on/off state.
 * `action: "start"`
 * `name: "My profile"` (optional)
 
-Check if optional `name` is defined. If so, try to set recording profile with the same name. In case of fail, ends this task. As the second step, start recording if it's not currently running.
+Check if optional `name` is defined. If so, try to set a recording profile with the same name. In case of fail, ends this task. As the second step, start recording if it's not currently running.
 
 * `action: "stop"`
 * `name: "My profile"` (optional)
 * `auto_save: [true,false]` (optional)
 
-Stop track recording, optionally with automatic save of track. If `name` is also defined, recording will be stopped only in case, profile with same name is currently active.
+Stop track recording, optionally with automatic save of track. If `name` is also defined, the recording will be stopped only in case, profile with the same name is currently active.
 
 * `action: "pause"`
 * `name: "My profile"` (optional)
 
-Pause active track recording. If `name` is also defined, recording will be paused only in case, profile with same name is currently active.
+Pause active track recording. If `name` is also defined, the recording will be paused only in case, profile with the same name is currently active.
 
 * `action: "toggle"`
 
-Only work if recording is started. If recording is `running`, pause it, otherwise if is `paused`, un-pause it.
+Only work if the recording is started. If the recording is `running`, pause it, otherwise if is `paused`, un-pause it.
 
 * `action: "add_wpt"`
 * `name: "Point name"` (optional)
