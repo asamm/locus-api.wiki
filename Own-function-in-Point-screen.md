@@ -4,7 +4,7 @@ Thanks to this, when tapped your application receive full point object that user
 ### Workflow
 
 **1a.** For all points: register intent-filter in your activity
-```
+```xml
 <intent-filter>
     <action android:name="locus.api.android.INTENT_ITEM_POINT_TOOLS" />
     <category android:name="android.intent.category.DEFAULT" />
@@ -12,7 +12,7 @@ Thanks to this, when tapped your application receive full point object that user
 ```
 
 **1b.** For geocaches only: register intent-filter for your activity
-```
+```xml
 <intent-filter>
     <action android:name="locus.api.android.INTENT_ITEM_POINT_TOOLS" />
     <category android:name="android.intent.category.DEFAULT" />
@@ -23,7 +23,7 @@ Thanks to this, when tapped your application receive full point object that user
 ```
 
 **2.** Handle received click in your activity as follows:
-```
+```kotlin
 public override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     ...
