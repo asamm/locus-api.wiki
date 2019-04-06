@@ -14,6 +14,18 @@ Every single task may have defined only single `action` parameter with additiona
 
 ## Tasks
 
+### `dashboard`
+> Locus Map 3.38+
+
+* `action: "on"`
+* `name: "Name of dashboard"`
+
+Display dashboard defined by its name over main map screen.
+
+* `action: "off"`
+
+Just hide current active dashboard. Nothing happens if no dashboard is active.
+
 ### `function`
 
 * `value: "[name]"`
