@@ -20,11 +20,11 @@ Every single task may have defined only single `action` parameter with additiona
 * `action: "on"`
 * `name: "Name of dashboard"`
 
-Display dashboard defined by its name over main map screen.
+Display dashboard defined by its name over the main map screen.
 
 * `action: "off"`
 
-Just hide current active dashboard. Nothing happens if no dashboard is active.
+Just hide the current active dashboard. Nothing happens if no dashboard is active.
 
 ### `function`
 
@@ -98,6 +98,7 @@ Move map in X-axis direction (`+` => right), by defined `X` value. Optional unit
 Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
 ### `map_rotate`
+> Locus Map 3.38+
 
 * `action: "on"`
 
