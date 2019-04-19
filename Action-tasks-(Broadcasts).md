@@ -97,6 +97,20 @@ Move map in X-axis direction (`+` => right), by defined `X` value. Optional unit
 
 Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
+### `map_rotate`
+
+* `action: "on"`
+
+Enable map rotation.
+
+* `action: "off"`
+
+Disable map rotation.
+
+* `action: "toggle"`
+
+Toggle map rotation.
+
 ### `map_zoom`
 
 * `action: "+"`
