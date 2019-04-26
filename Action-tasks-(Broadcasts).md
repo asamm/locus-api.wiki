@@ -182,27 +182,27 @@ Stop track recording, optionally with automatic save of track. If `name` is also
 Pause active track recording. If `name` is also defined, the recording will be paused only in case, profile with the same name is currently active.
 
 * `action: "toggle"`
-
-Only work if the recording is started. If the recording is `running`, pause it, otherwise if is `paused`, un-pause it.
+* `allow_start: [true,false]` (optional, Locus Map 3.38+)
+Allow toggling recording state. If the recording is `running`, pause it, otherwise if is `paused`, un-pause it. When recording is not running at all, nothing happens if parameter `allow_start` is not set to `true`
 
 * `action: "add_wpt"`
 * `name: "Point name"` (optional)
 * `auto_save: [true,false]` (optional)
 * `action_after: "[audio,photo,video]"` (optional)
 
-Add waypoint to current active recording. Extra parameters are optional and may predefine point `name`, allow to save point automatically and also allows to take an audio/photo/video point directly.
+Add waypoint to the current active recording. Extra parameters are optional and may predefine point `name`, allow to save point automatically and also allows to take an audio/photo/video point directly.
 
 ## Samples
 
 Samples below show parameters that need to be defined for custom `intents` or for example for **Tasker** application. All intents need to be sent as `broadcasts` (in **Tasker** defined as `Broadcast Receiver`).
 
-Intent may have also defined package parameter that say "which application should receive it". In case, you use Locus Map Free (Beta) and Locus Map Pro at once, or in case of target platform **Android 8+,** it is necessary to set this parameter too.
+The intent may have also defined a package parameter that say "which application should receive it". In case, you use Locus Map Free (Beta) and Locus Map Pro at once, or in case of target platform **Android 8+,** it is necessary to set this parameter too.
 
 _Locus Map Free (Beta)_: `menion.android.locus`
 
 _Locus Map Pro_: `menion.android.locus.pro`
 
-### Zoom in map
+### Zoom in the map
 
 _action_: `com.asamm.locus.ACTION_TASK`
 
