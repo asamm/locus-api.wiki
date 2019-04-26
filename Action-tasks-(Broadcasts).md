@@ -183,6 +183,7 @@ Pause active track recording. If `name` is also defined, the recording will be p
 
 * `action: "toggle"`
 * `allow_start: [true,false]` (optional, Locus Map 3.38+)
+
 Allow toggling recording state. If the recording is `running`, pause it, otherwise if is `paused`, un-pause it. When recording is not running at all, nothing happens if parameter `allow_start` is not set to `true`
 
 * `action: "add_wpt"`
