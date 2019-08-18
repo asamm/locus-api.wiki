@@ -51,7 +51,7 @@ override fun onCreate(savedInstanceState: Bundle?) {
 
 **2b.** Or similarly, handle received click (in case of 1b) in your activity as follows:
 
-```
+```kotlin
 public override fun onCreate(savedInstanceState: Bundle?) {
     super.onCreate(savedInstanceState)
     ...
