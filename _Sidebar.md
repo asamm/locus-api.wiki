@@ -22,7 +22,7 @@
   * [Work with known track](https://github.com/asamm/locus-api/wiki/Work-with-known-track)
 
 * Other/advanced features
-  * [App in `Main menu`](https://github.com/asamm/locus-api/wiki/App-in-main-menu)
+  * [App in Main menu](https://github.com/asamm/locus-api/wiki/App-in-main-menu)
   * [App as location source](https://github.com/asamm/locus-api/wiki/App-as-location-source)
   * [App as Search source](https://github.com/asamm/locus-api/wiki/App-as-Search-source)
   * [Pick location from Locus Map](https://github.com/asamm/locus-api/wiki/Pick-location-from-Locus-Map)
