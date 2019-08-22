@@ -6,7 +6,7 @@ Before you start work with Locus Map application, the first necessary step is to
 
 An object that transports these data, is called `LocusVersion`. To get a valid `LocusVersion` object, use
 
-```
+```kotlin
 val lv = LocusUtils.getActiveVersion(ctx)
 if (activeLocus == null) {
     // no Locus application is installed
@@ -25,7 +25,6 @@ In many situations (the state of Locus, working with the file system, formatting
 
 For this exists object `LocusInfo` that contains many interesting facts from Locus life. To get `LocusInfo` for certain `LocusVersion`, use
 
-```
 ```kotlin
 val locusInfo = ActionBasics.getLocusInfo(ctx, lv)
 if (locusInfo == null) {
