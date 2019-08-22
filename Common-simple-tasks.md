@@ -1,18 +1,6 @@
 **Last update: API 0.9.0**
 
-### Get active Locus Map version
-
-To call most of API functions, `LocusVersion` object is needed. To obtain current Locus Map version, use
-
-```kotlin
-val lv = LocusUtils.getActiveVersion(ctx)
-```
-
-or to iterate over all available app versions (imagine Locus Map Free & Pro on the same device), use
-
-```kotlin
-val versions = LocusUtils.getAvailableVersions(context)
-```
+Check the [first steps](https://github.com/asamm/locus-api/wiki/First-steps) to get a basic overview of common patterns in Locus API.
 
 ### Get app core information
 
