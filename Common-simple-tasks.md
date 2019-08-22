@@ -35,3 +35,9 @@ val lv = LocusUtils.createLocusVersion(ctx, intent)
 ```
 
 to immediately construct required `LocusVersion` from received intent.
+
+### Start Locus Map if not running
+
+```kotlin
+LocusUtils.callStartLocusMap(ctx)
+```
