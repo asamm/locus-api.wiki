@@ -21,11 +21,14 @@
   * [Own function in Track screen](https://github.com/asamm/locus-api/wiki/Own-function-in-Track-screen)
   * [Work with known track](https://github.com/asamm/locus-api/wiki/Work-with-known-track)
 
-* Other/advanced features
+* Integration into Locus Map
   * [App in Main menu](https://github.com/asamm/locus-api/wiki/App-in-main-menu)
   * [App as location source](https://github.com/asamm/locus-api/wiki/App-as-location-source)
   * [App as Search source](https://github.com/asamm/locus-api/wiki/App-as-Search-source)
+
+* Other/advanced features
   * [Pick location from Locus Map](https://github.com/asamm/locus-api/wiki/Pick-location-from-Locus-Map)
+  * [Get map preview](https://github.com/asamm/locus-api/wiki/Get-map-preview)
   * [Send file to Locus Map](https://github.com/asamm/locus-api/wiki/Sending-file-to-Locus-Map)
   * [Geocaching Field Notes](https://github.com/asamm/locus-api/wiki/Geocaching-Field-Notes)
   * [Periodic updates](https://github.com/asamm/locus-api/wiki/Periodic-updates)
