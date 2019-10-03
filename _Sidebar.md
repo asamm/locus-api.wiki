@@ -1,8 +1,10 @@
 * Basics
   * [Tips for developers](https://github.com/asamm/locus-api/wiki/Tips-for-developers)
+  * [Add-on is ready](https://github.com/asamm/locus-api/wiki/Addon-is-ready)
+
+* Non-API tools
   * [Public intents](https://github.com/asamm/locus-api/wiki/Public-Intents)
   * [Action tasks (Broadcasts)](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts))
-  * [Add-on is ready](https://github.com/asamm/locus-api/wiki/Addon-is-ready)
 
 * Using API
   * [Installation](https://github.com/asamm/locus-api/wiki/Adding-Locus-API-to-project)
