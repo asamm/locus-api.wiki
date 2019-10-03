@@ -2,7 +2,7 @@
   * [Tips for developers](https://github.com/asamm/locus-api/wiki/Tips-for-developers)
   * [Public intents](https://github.com/asamm/locus-api/wiki/Public-Intents)
   * [Action tasks (Broadcasts)](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts))
-  * [Addon is ready, what next?](https://github.com/asamm/locus-api/wiki/Addon-is-ready,-what-next%3F)
+  * [Add-on is ready](https://github.com/asamm/locus-api/wiki/Addon-is-ready)
 
 * Using API
   * [Installation](https://github.com/asamm/locus-api/wiki/Adding-Locus-API-to-project)
