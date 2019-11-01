@@ -26,6 +26,16 @@ locusInfo.getRootDirectory()
 
 And so on. Check Javadocs for LocusInfo object to see all available options.
 
+### Get app statistics
+
+Object [`UpdateContainer`](locus-api-android/src/main/java/locus/api/android/features/periodicUpdates/UpdateContainer.kt) hold many various information about current map view, location, navigation system etc.
+
+```kotlin
+val locusInfo = ActionBasics.getUpdateContainer(ctx, lv)
+```
+
+The container is re-generated once per 1/2 second, so more frequent requests result in the same object.
+
 ### Fast work with certain version after received intent
 
 Since Locus version 279, all intents that Locus send contains it's `packageName`, so you may use
