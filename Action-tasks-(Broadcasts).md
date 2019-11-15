@@ -124,7 +124,8 @@ Perform zoom-out action.
 
 * `action: "value"`
 
-Zoom to certain value (in range `[1-26]`)
+Zoom to certain value (in range `[1-26]`). 
+Sample `tasks: { map_zoom: { action: "value", value: "20" } }`
 
 ### `open`
 
