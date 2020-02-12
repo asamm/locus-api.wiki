@@ -28,10 +28,10 @@ And so on. Check Javadocs for LocusInfo object to see all available options.
 
 ## Get app statistics
 
-Object [`UpdateContainer`](locus-api-android/src/main/java/locus/api/android/features/periodicUpdates/UpdateContainer.kt) hold many various information about current map view, location, navigation system etc.
+Object [`UpdateContainer`](https://github.com/asamm/locus-api/blob/master/locus-api-android/src/main/java/locus/api/android/features/periodicUpdates/UpdateContainer.kt) hold a lot of various information about the current map view, location, navigation system etc.
 
 ```kotlin
-val locusInfo = ActionBasics.getUpdateContainer(ctx, lv)
+val uc = ActionBasics.getUpdateContainer(ctx, lv)
 ```
 
 The container is re-generated once per 1/2 second, so more frequent requests result in the same object.
