@@ -35,6 +35,7 @@ Start certain "big" function (from internally defined functions, like these avai
 *Possible values*:
 * `altitude_manager` : app altitude manager
 * `quick_action_menu` : action menu for fast access for predefined functions (since 3.36.0)
+* `screen_compass` : screen with compass
 * `screen_data` : screen with users points/tracks, opened on last visible tab
 * `screen_data_points` : screen with users points
 * `screen_data_tracks` : screen with users tracks
@@ -44,7 +45,7 @@ Start certain "big" function (from internally defined functions, like these avai
 * `screen_store` : Locus Store for download/purchase of additional content
 
 ### `guide_to`
-> Locus Map 3.39+
+> Locus Map 3.49+
 
 * `name: "Name of point"` (optional)
 * `lon: "Geographic longitude (-180°;180°)"`
