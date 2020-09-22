@@ -239,3 +239,12 @@ _extra_: `tasks: { track_record: { action: "start", name: "Hiking" } }`
 _action_: `com.asamm.locus.ACTION_TASK`
 
 _extra_: `tasks: { function: { value: "quick_action_menu" } }`
+
+### Start guidance to point & display compass
+
+_action_: `com.asamm.locus.ACTION_TASK`
+
+_extra_: `tasks: { 
+	function: { value: "screen_compass" }, 
+	guide_to: { name: "My point", lon: 50.12345, lat: 15.12345 } 
+}`
