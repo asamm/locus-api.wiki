@@ -43,6 +43,15 @@ Start certain "big" function (from internally defined functions, like these avai
 * `screen_maps` : main app map manager
 * `screen_store` : Locus Store for download/purchase of additional content
 
+### `guide_to`
+> Locus Map 3.39+
+
+* `name: "Name of point"` (optional)
+* `lon: "Geographic longitude (-180°;180°)"`
+* `lat: "Geographic latitude (-90°;90°)"`
+
+Start guide to a certain point defined by name and coordinates.
+
 ### `live_tracking_asamm`
 
 * `action: "start"`
