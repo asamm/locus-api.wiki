@@ -15,7 +15,7 @@ Every single task may have defined only single `action` parameter with additiona
 ## Tasks
 
 ### `dashboard`
-> Locus Map 3.38+
+> Locus Map/Classic 3.38+
 
 * `action: "on"`
 * `name: "Name of dashboard"`
@@ -45,7 +45,7 @@ Start certain "big" function (from internally defined functions, like these avai
 * `screen_store` : Locus Store for download/purchase of additional content
 
 ### `guide_to`
-> Locus Map 3.49+
+> Locus Map/Classic 3.49+
 
 * `name: "Name of point"` (optional)
 * `lon: "Geographic longitude (-180°;180°)"`
@@ -108,7 +108,7 @@ Move map in X-axis direction (`+` => right), by defined `X` value. Optional unit
 Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
 ### `map_rotate`
-> Locus Map 3.38+
+> Locus Map/Classic 3.38+
 
 * `action: "on"`
 
@@ -134,7 +134,7 @@ Perform zoom-out action.
 
 * `action: "value"`
 
-Zoom to certain value (in range `[1-26]`).
+Zoom to a certain value (in range `[1-26]`).
 
 Sample `tasks: { map_zoom: { action: "value", value: "20" } }`
 
@@ -151,11 +151,20 @@ Open app main menu.
 
 Activate preset defined by its name.
 
+### `quick_bookmark`
+
+> Locus Map 4.0+
+
+Execute a certain quick bookmark defined by its name.
+
+* `action: "start"`
+* `name: "Name of the bookmark"`
+
 ### `screen_lock`
 
 * `action: "on"`
 
-Enable screen lock on main screen.
+Enable screen lock on the main screen.
 
 * or `action: "off"`
 
