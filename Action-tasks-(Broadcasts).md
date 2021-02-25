@@ -70,12 +70,12 @@ Stop Asamm based Live tracking, optionally with the certain configuration define
 * `action: "start"`
 * `name: "Name of configuration"` (optional)
 
-Start custom based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+Start custom-based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
 
 * `action: "stop"`
 * `name: "Name of configuration"` (optional)
 
-Stop custom based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+Stop custom-based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
 ### `map_center`
 
@@ -137,6 +137,27 @@ Perform zoom-out action.
 Zoom to a certain value (in range `[1-26]`).
 
 Sample `tasks: { map_zoom: { action: "value", value: "20" } }`
+
+### `navigate_to`
+> Locus Map/Classic 3.51+
+
+* `name: "Name of point"` (optional)
+* `lon: "Geographic longitude (-180°;180°)"`
+* `lat: "Geographic latitude (-90°;90°)"`
+
+Start the "Navigate to" screen to a certain pre-set point defined by name and coordinates. There is still a need to manually trigger the start of navigation in the UI.
+
+### `navigation`
+
+Choose only one of the possible actions.
+
+* `action: "recalculate"`
+
+Recalculate current active navigation.
+
+* `action: "stop"`
+
+Stop current navigation.
 
 ### `open`
 
