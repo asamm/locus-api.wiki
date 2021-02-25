@@ -150,8 +150,6 @@ Start the "Navigate to" screen to a certain pre-set point defined by name and co
 ### `navigation`
 > Locus Map/Classic 3.51+
 
-Choose only one of the possible actions.
-
 * `action: "recalculate"`
 
 Recalculate current active navigation.
