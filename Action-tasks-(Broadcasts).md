@@ -148,6 +148,7 @@ Sample `tasks: { map_zoom: { action: "value", value: "20" } }`
 Start the "Navigate to" screen to a certain pre-set point defined by name and coordinates. There is still a need to manually trigger the start of navigation in the UI.
 
 ### `navigation`
+> Locus Map/Classic 3.51+
 
 Choose only one of the possible actions.
 
