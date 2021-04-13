@@ -56,9 +56,9 @@ Start guide to a certain point defined by name and coordinates.
 ### `live_tracking_asamm`
 
 * `action: "start"`
-* `name: "Name of configuration"` (optional)
+* `name: "Name of configuration"`
 
-Start Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+Start Asamm based Live tracking defined by "profile ID" identification. Value is visible in the app UI, in the detail of the tracking profile at the bottom.
 
 * `action: "stop"`
 * `name: "Name of configuration"` (optional)
