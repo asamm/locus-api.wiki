@@ -215,12 +215,18 @@ Check if optional `name` is defined. If so, try to set a recording profile with 
 * `name: "My profile"` (optional)
 * `auto_save: [true,false]` (optional)
 
-Stop track recording, optionally with automatic save of track. If `name` is also defined, the recording will be stopped only in case, profile with the same name is currently active.
+Stop track recording, optionally with automatic save of track (if missing, the value from the profile is used). If `name` is also defined, the recording will be stopped only in case, profile with the same name is currently active.
 
 * `action: "pause"`
 * `name: "My profile"` (optional)
 
 Pause active track recording. If `name` is also defined, the recording will be paused only in case, profile with the same name is currently active.
+
+* `action: "discard"`
+* `name: "My profile"` (optional)
+* `confirm: [true,false]`
+
+Discard current active track recording. Parameter `confirm` specify, if user confirmation is needed. In case, the application is currently not visible, track recording is always discarded without confirmation. If `name` is also defined, the recording will be discarded only in case, profile with the same name is currently active.
 
 * `action: "toggle"`
 * `allow_start: [true,false]` (optional, Locus Map 3.38+)
