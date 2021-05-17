@@ -34,7 +34,8 @@ Start certain "big" function (from internally defined functions, like these avai
 
 *Possible values*:
 * `altitude_manager` : app altitude manager
-* `quick_action_menu` : action menu for fast access for predefined functions (since 3.36.0)
+* `quick_action_menu` (deprecated, use 'floating_menu' below) : action menu for fast access for predefined functions (since 3.36.0)
+* `floating_menu` : action menu for fast access for predefined functions (since 3.53/4.2)
 * `screen_compass` : screen with compass
 * `screen_data` : screen with users points/tracks, opened on last visible tab
 * `screen_data_points` : screen with users points
