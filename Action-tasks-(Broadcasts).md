@@ -165,6 +165,17 @@ Stop current navigation.
 
 Open app main menu.
 
+### `poi_alert`
+> Locus Map/Classic 4.2+/3.53+
+
+* `action: "start"`
+
+Start the POI Alert feature with the last used parameters.
+
+* `action: "stop"
+
+Stop the POI Alert feature.
+
 ### `preset`
 
 * `action: "start"`
