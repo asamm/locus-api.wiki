@@ -172,7 +172,7 @@ Open app main menu.
 
 Start the POI Alert feature with the last used parameters.
 
-* `action: "stop"
+* `action: "stop"`
 
 Stop the POI Alert feature.
 
