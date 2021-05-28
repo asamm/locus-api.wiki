@@ -108,6 +108,19 @@ Move map in X-axis direction (`+` => right), by defined `X` value. Optional unit
 
 Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
+### `map_move_zoom`
+> Locus Map/Classic 4.2/3.53
+
+* `value_x: [+,-]X`
+* `unit_x: "[%,dp,px]"` (optional)
+* `value_y: [+,-]X`
+* `unit_y: "[%,dp,px]"` (optional)
+* `zoom: [0;22]` (optional)
+* `animate: "[true/false]"` (optional)
+* `keep_centering: "[true/false]"` (optional)
+
+Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom. This action may be also optionally animated by the quick 100ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
+
 ### `map_rotate`
 > Locus Map/Classic 3.38+
 
