@@ -95,16 +95,16 @@ Toggle map centering.
 ### `map_move_x`
 
 * `value: [+,-]X`
-* `unit: "[%,dp,px]"` (optional)
-* `keep_centering: "[true/false]"` (optional)
+* `unit: "[%,dp,px]"` (optional, default: `px`)
+* `keep_centering: "[true/false]"` (optional, default: `false`)
 
 Move map in X-axis direction (`+` => right), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
 ### `map_move_y`
 
 * `value: [+,-]X`
-* `unit: "[%,dp,px]"` (optional)
-* `keep_centering: "[true/false]"` (optional)
+* `unit: "[%,dp,px]"` (optional, default: `px`)
+* `keep_centering: "[true/false]"` (optional, default: `false`)
 
 Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
 
@@ -112,12 +112,12 @@ Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional uni
 > Locus Map/Classic 4.2/3.53
 
 * `value_x: [+,-]X`
-* `unit_x: "[%,dp,px]"` (optional)
+* `unit_x: "[%,dp,px]"` (optional, default: `px`)
 * `value_y: [+,-]X`
-* `unit_y: "[%,dp,px]"` (optional)
-* `zoom: [0;22]` (optional)
-* `animate: "[true/false]"` (optional)
-* `keep_centering: "[true/false]"` (optional)
+* `unit_y: "[%,dp,px]"` (optional, default: `px`)
+* `zoom: [1;22]` (optional, default: `0`)
+* `animate: "[true/false]"` (optional, default: `true`)
+* `keep_centering: "[true/false]"` (optional, default: `false`)
 
 Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom. This action may be also optionally animated by the quick 250ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
 
