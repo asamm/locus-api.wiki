@@ -119,7 +119,9 @@ Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional uni
 * `animate: "[true/false]"` (optional)
 * `keep_centering: "[true/false]"` (optional)
 
-Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom. This action may be also optionally animated by the quick 100ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
+Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom. This action may be also optionally animated by the quick 250ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
+
+Suggestion: not to use for repeated actions (like long-press of hardware button), because there is no guarantee, that previous task will be 100% finished.
 
 ### `map_rotate`
 > Locus Map/Classic 3.38+
