@@ -115,11 +115,11 @@ Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional uni
 * `unit_x: "[%,dp,px]"` (optional, default: `px`)
 * `value_y: [+,-]X`
 * `unit_y: "[%,dp,px]"` (optional, default: `px`)
-* `zoom: [1;22]` (optional, default: `0`)
+* `zoom: [0;24]` (optional, default: `-1`)
 * `animate: "[true/false]"` (optional, default: `true`)
 * `keep_centering: "[true/false]"` (optional, default: `false`)
 
-Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom. This action may be also optionally animated by the quick 250ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
+Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom (value below '0' means: no zoom). This action may be also optionally animated by the quick 250ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
 
 Suggestion: not to use for repeated actions (like long-press of hardware button), because there is no guarantee, that previous task will be 100% finished.
 
@@ -150,7 +150,7 @@ Perform zoom-out action.
 
 * `action: "value"`
 
-Zoom to a certain value (in range `[0-24]`).
+Zoom to a certain value (in range `[0;24]`).
 
 Sample `tasks: { map_zoom: { action: "value", value: "20" } }`
 
