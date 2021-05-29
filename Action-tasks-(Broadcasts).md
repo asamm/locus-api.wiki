@@ -115,8 +115,14 @@ Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional uni
 * `move_by_x_unit: "[%,dp,px]"` (optional, default: `px`)
 * `move_by_y: [+,-]X`
 * `move_by_y_unit: "[%,dp,px]"` (optional, default: `px`)
+
+or
+
 * `move_to_lon: "Geographic longitude (-180°;180°)"`
 * `move_to_lat: "Geographic latitude (-90°;90°)"`
+
+optional
+
 * `zoom: [0;24]` (optional, default: `-1`)
 * `animate: "[true/false]"` (optional, default: `true`)
 * `keep_centering: "[true/false]"` (optional, default: `false`)
