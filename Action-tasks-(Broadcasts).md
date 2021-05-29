@@ -111,17 +111,23 @@ Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional uni
 ### `map_move_zoom`
 > Locus Map/Classic 4.2/3.53
 
-* `value_x: [+,-]X`
-* `unit_x: "[%,dp,px]"` (optional, default: `px`)
-* `value_y: [+,-]X`
-* `unit_y: "[%,dp,px]"` (optional, default: `px`)
+* `move_by_x: [+,-]X`
+* `move_by_x_unit: "[%,dp,px]"` (optional, default: `px`)
+* `move_by_y: [+,-]X`
+* `move_by_y_unit: "[%,dp,px]"` (optional, default: `px`)
+* `move_to_lon: "Geographic longitude (-180°;180°)"`
+* `move_to_lat: "Geographic latitude (-90°;90°)"`
 * `zoom: [0;24]` (optional, default: `-1`)
 * `animate: "[true/false]"` (optional, default: `true`)
 * `keep_centering: "[true/false]"` (optional, default: `false`)
 
-Move map in X-axis and Y-axis direction (at least one direction have to be defined) and optionally change the zoom (value below '0' means: no zoom). This action may be also optionally animated by the quick 250ms animation. Optional parameter `keep_centering` allows keeping enabled "hold center".
+Complex action that is able to move and zoom with the map. It is necessary to follow these conditions:
+* there have to be defined movement, otherwise, the task will fail
+* use 'move_by' for relative movement with the map or 'move_to' for absolute movement to a certain location
+* change of the zoom is an optional parameter
+* `keep_centering` is also optional and allows keeping enabled "hold center"
 
-Suggestion: not to use for repeated actions (like long-press of hardware button), because there is no guarantee, that previous task will be 100% finished.
+Suggestion: do not use for repeated actions (like long-press of hardware button), because there is no guarantee, that the previous task will be 100% finished. For quick relative movement of the map without any delay (useful for repeated long-press calls for example), use `map_move_x` and `map_move_y` actions.
 
 ### `map_rotate`
 > Locus Map/Classic 3.38+
