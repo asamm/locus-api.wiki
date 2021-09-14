@@ -39,7 +39,7 @@ dependencies {
 }
 ```
 
-### Signing API
+### Signing
 _Locus API Sample_ application (and also add-ons we publish) warn about missing parameters. 
 
 All parameters needed to sign app, place into system Environmental variables as follows:
@@ -51,3 +51,5 @@ ANDROID_SIGN_DEBUG = <path to debug keystore>|android|androiddebugkey|android
 # Setup signing by RELEASE certificate
 ANDROID_SIGN_DEBUG = <path to release keystore>|<store password>|<key alias>|<key password>
 ```
+
+**Note**: usually it is necessary to restart Android Studio to make new ENV keys available.
