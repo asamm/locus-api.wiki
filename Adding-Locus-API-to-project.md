@@ -39,23 +39,15 @@ dependencies {
 }
 ```
 
-### Using global parameters
+### Signing API
 _Locus API Sample_ application (and also add-ons we publish) warn about missing parameters. 
 
-All parameters needed to sign app, place into *gradle.properties* file in `~/.gradle` directory as follows:
+All parameters needed to sign app, place into system Environmental variables as follows:
 
 ```
 # Setup signing by DEBUG certificate
-SIGN_DEBUG_STORE_FILE = 'path to debug keystore'
-SIGN_DEBUG_STORE_PASSWORD = android
-SIGN_DEBUG_KEY_ALIAS = androiddebugkey
-SIGN_DEBUG_KEY_PASSWORD = android
+ANDROID_SIGN_DEBUG = <path to debug keystore>|android|androiddebugkey|android
 
 # Setup signing by RELEASE certificate
-SIGN_RELEASE_STORE_FILE = 'path to release keystore'
-SIGN_RELEASE_STORE_PASSWORD = password
-SIGN_RELEASE_KEY_ALIAS = key_alias
-SIGN_RELEASE_KEY_PASSWORD = key_password
+ANDROID_SIGN_DEBUG = <path to release keystore>|<store password>|<key alias>|<key password>
 ```
-
-All parameters needed to work with project, place into *gradle.properties* file in the root of project directory as we did for our [main gradle.properties](https://github.com/asamm/locus-api/blob/master/gradle.properties) file.
