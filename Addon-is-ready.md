@@ -1,38 +1,28 @@
 **Firstly, congratulations!**
-
 ## Icon
+We'd like all Locus Map add-ons to be clearly distinguishable and related to the main app at the same time. Therefore, we need all Locus Map add-ons to be created upon a common base icon. You can download it from the [data](https://github.com/asamm/locus-api/tree/master/_data) directory. Available sizes are for mdpi, hdpi, xhdpi, xxhdpi resolutions, and also a big 512×512 icon.
+__Only the bottom left quarter of the main icon is available for customization. The remaining area of the icon must be left intact__.
 
-Re-use the existing base icon for Locus is recommended.
+__The icon is available for Locus Map add-ons only__
 
-All icons are available in [data](https://github.com/asamm/locus-api/tree/master/_data) directory. Available sizes are for mdpi, hdpi, xhdpi, xxhdpi and also big 512×512 icon. Currently exists two versions. The new version of the icon is planned for new Locus Map 4 (in preparation).
-
-The bottom left corner is ready for styling, so feel free to re-use it and update it.
-
-__Icon is available for Locus add-ons only__.
-
-## Information in Locus
-
-Add-on may be added into the list of add-ons directly in the Locus Map application.
+## Information in Locus Map
+The add-on can be added to the list of add-ons directly in the Locus Map application.
 
 __For this we need__:
 * **icon** 96×96 px
 * **name** of add-on
-* short **description**. Keep it up to around 150 chars.
+* **description** - should be brief, not longer than 150 chars.
 * **package name** of your add-on
-* **starting point** - activity with LAUNCHER category
+* **starting point** - activity with LAUNCHER category. 
 
-With this information we may add your add-on to the list directly in Locus Map application.
+Without this info, we can't list the add-on directly in the Locus Map app.
 
 ## Information on Google Play
-
 … and other possible Stores.
 
-In the end of your text (listing), add
+* **Add-on name** must end with **"for Locus Map"**. For example, "Augmented reality for Locus Map".
 
-**[Add-on for application Locus Map](https://play.google.com/store/search?q=Add-on%20for%20application%20Locus%20Map)**
-
-Because this text is searched directly from Locus when users search for more add-ons!
+* **Add-on for application Locus Map** must be added at the end of your add-on listing. This text is searched directly from Locus Map when users [search for more add-ons](https://play.google.com/store/search?q=Add-on%20for%20application%20Locus%20Map)!
 
 ## Propagation
-
-Our Facebook, Google+, Blog on the homepage are ready to write something nice about your work!
+Our [blog on Locus Map homepage](https://www.locusmap.app/news/), [Facebook](https://www.facebook.com/locusmap), [Twitter](https://twitter.com/locusmap) etc. are ready to write something nice about your work! So when you have anything interesting, just let us know!
