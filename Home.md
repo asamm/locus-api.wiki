@@ -63,7 +63,7 @@ Applications that use Locus API (but still works separately) or communicate with
 | Locus - addon GeoGet Database | WTFPL, [source](https://github.com/JerabekJakub/LocusAddonGeogetDatabase) | removed |
 | Locus - addon GpsTrace | closed | removed |
 | Locus - addon GSAK Database | WTFPL | removed |
-| HS-CAT~~ | closed | removed |
+| HS-CAT | closed | removed |
 | Locus - addon Parcel Info | closed | removed |
 
 | Name | Source/license | More |
