@@ -25,7 +25,7 @@ Enjoy Locus API and do not forget to write to us about your new amazing add-ons/
 | Locus Map - add-on Geocaching4Locus | GNU/GPL, [source](https://github.com/arcao/Geocaching4Locus) | [homepage](https://geocaching4locus.eu/), [Google Play](https://play.google.com/store/apps/details?id=com.arcao.geocaching4locus) |
 | Locus Map - addon GeoGet4Locus | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.geoget.locusaddon)
 | Locus - multi cache solver | closed | [homepage](http://www.locus-solver.de/), [Google Play](https://play.google.com/store/apps/details?id=locus.addon.mcs) |
-| Locus - addon Heart rate zone | X | [Google Play](https://play.google.com/store/apps/details?id=com.gilisztaturmixgmail.locus_addon_hr) |
+| Locus - addon Heart rate zone | closed | [Google Play](https://play.google.com/store/apps/details?id=com.gilisztaturmixgmail.locus_addon_hr) |
 | Locus - Addon New Cache Point | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.jerabekjakub.locusaddon.newgeocachepoint) |
 | Locus - addon Pebble | closed | [Google Play](https://play.google.com/store/apps/details?id=com.gilisztaturmixgmail.locus_addon_pebble) |
 | Locus - Addon Satellite Images | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.jerabekjakub.locusaddon.offlinegooglemaps) |
