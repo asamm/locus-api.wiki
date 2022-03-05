@@ -274,6 +274,7 @@ Allow toggling recording state. If the recording is `running`, pause it, otherwi
 
 * `action: "add_wpt"`
 * `name: "Point name"` (optional)
+* `description: "Point description"` (optional)
 * `auto_save: [true,false]` (optional)
 * `action_after: "[audio,photo,video]"` (optional)
 
