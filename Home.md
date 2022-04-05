@@ -17,7 +17,6 @@ Enjoy Locus API and do not forget to write to us about your new amazing add-ons/
 | Coordinate Joker | GNU/GPL, [source](https://github.com/siggel/coordinatejoker) | [homepage](https://sites.google.com/site/coordinatejoker/about), [Google Play](https://play.google.com/store/apps/details?id=com.github.siggel.coordinatejoker) |
 | DirectCall | BSD3, [source](https://github.com/Erlkoenig90/DirectCall) | [Google Play](https://play.google.com/store/apps/details?id=de.niklas_guertler.directcall) |
 | Locus Addon FieldNotes | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.yard.android.locus.addon.fieldnotes) |
-| Freemap.sk addon for Locus | closed | [Google Play](https://play.google.com/store/apps/details?id=sk.freemap.locus.addon.routePlanner) |
 | GSAK4Locus | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.geoget.locusaddon.gsak) |
 | GSAK for Locus | WTFPL, [source](https://github.com/bubendorf/LocusAddonGsakDatabase) | [Google Play](https://play.google.com/store/apps/details?id=ch.bubendorf.locusaddon.gsakdatabase) |
 | Hotlink | closed | [Google Play](https://play.google.com/store/apps/details?id=cz.d2s.hotlink) |
@@ -60,6 +59,7 @@ Applications that use Locus API (but still works separately) or communicate with
 
 | Name | Source/license | More |
 |:------------- |:-------------:|:-----:|
+| Freemap.sk addon for Locus | closed | [Google Play](https://play.google.com/store/apps/details?id=sk.freemap.locus.addon.routePlanner) |
 | Locus - addon GeoGet Database | WTFPL, [source](https://github.com/JerabekJakub/LocusAddonGeogetDatabase) | removed |
 | Locus - addon GpsTrace | closed | removed |
 | Locus - addon GSAK Database | WTFPL | removed |
