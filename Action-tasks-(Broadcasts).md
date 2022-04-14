@@ -225,9 +225,13 @@ Execute a certain quick bookmark defined by its name.
 
 Enable screen lock on the main screen.
 
-* or `action: "off"`
+* `action: "off"`
 
 Disable screen lock on the main screen.
+
+* or `action: "toggle"`
+
+Toggle visibility of the screen lock on the main screen.
 
 ### `screen_on_off`
 
