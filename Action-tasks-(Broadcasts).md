@@ -252,7 +252,7 @@ Toggle screen on/off state.
 * `action: "start"`
 * `name: "My profile"` (optional)
 
-Check if optional `name` is defined. If so, try to set a recording profile with the same name. In case of fail, ends this task. As the second step, start recording if it's not currently running.
+Check if the optional `name` is defined. If so, try to set a recording profile with the same name. In case of fail, ends this task. As the second step, start recording if it's not currently running.
 
 * `action: "stop"`
 * `name: "My profile"` (optional)
@@ -269,7 +269,7 @@ Pause active track recording. If `name` is also defined, the recording will be p
 * `name: "My profile"` (optional)
 * `confirm: [true,false]`
 
-Discard current active track recording. Parameter `confirm` specify, if user confirmation is needed. In case, the application is currently not visible, track recording is always discarded without confirmation. If `name` is also defined, the recording will be discarded only in case, profile with the same name is currently active.
+Discard the current active track recording. Parameter `confirm` specify, if user confirmation is needed. In case, the application is currently not visible, track recording is always discarded without confirmation. If `name` is also defined, the recording will be discarded only in case, profile with the same name is currently active.
 
 * `action: "toggle"`
 * `allow_start: [true,false]` (optional, Locus Map 3.38+)
@@ -283,6 +283,14 @@ Allow toggling recording state. If the recording is `running`, pause it, otherwi
 * `action_after: "[audio,photo,video]"` (optional)
 
 Add waypoint to the current active recording. Extra parameters are optional and may predefine point `name`, allow to save point automatically and also allows to take an audio/photo/video point directly.
+
+### `weather`
+> Locus Map 4.15+
+
+* `lon: "Geographic longitude (-180°;180°)"` (optional)
+* `lat: "Geographic latitude (-90°;90°)"` (optional)
+
+Start the "Weather" screen with a certain pre-defined location. The current map screen center is used when coordinates are invalid (or not defined).
 
 ## Samples
 
