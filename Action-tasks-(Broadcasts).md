@@ -157,6 +157,21 @@ Complex action that is able to move and zoom with the map. It is necessary to fo
 
 Suggestion: do not use it for repeated actions (like the long-press of the hardware button), because there is no guarantee, that the previous task will be 100% finished. For quick relative movement of the map without any delay (useful for repeated long-press calls for example), use `map_move_x` and `map_move_y` actions.
 
+### `map_overlay`
+> Locus Map 4.18
+
+* `action: "on"`
+
+Turn the map overlay on.
+
+* `action: "off"`
+
+Turn the map overlay off.
+
+* `action: "toggle"`
+
+Switch the enabled/disabled state of the map overlay.
+
 ### `map_reload_theme`
 > Locus Map 4.18
 
