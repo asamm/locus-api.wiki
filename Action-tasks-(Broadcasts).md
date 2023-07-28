@@ -93,13 +93,6 @@ Start custom-based Live tracking, optionally with the certain configuration defi
 
 Stop custom-based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
-### `map_base_active`
-> Locus Map 4.18
-
-* `action: "toggle_last"`
-
-Switch the current map to the previously selected map. So it is easy to toggle between current and previous map.
-
 ### `map_center`
 
 * `action: "on"`
@@ -113,6 +106,13 @@ Disable map centering.
 * `action: "toggle"`
 
 Toggle map centering.
+
+### `map_layer_base`
+> Locus Map 4.18
+
+* `action: "toggle_last"`
+
+Switch the current map to the previously selected map. So it is easy to toggle between current and previous map.
 
 ### `map_move_x`
 
