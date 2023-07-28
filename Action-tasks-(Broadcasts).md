@@ -1,6 +1,6 @@
 ## Basic information
 
-[Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between own components) piece of information bundled in [Intent] object. Mechanism how are data send is called broadcasting.
+[Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between its own components) piece of information bundled in the [Intent] object. The mechanism of how are data send is called broadcasting.
 
 [Samples](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts)#samples) at bottom.
 
@@ -8,9 +8,9 @@
 
 Locus Map since version 3.31 supports the new bunch of commands, that are received as Broadcast intent with defined tasks & actions to do. 
 
-Every broadcast has to have defined `tasks` parameter with well formatted JSON object. Tasks usually have other parameters. In most cases, it is `action` parameter that defined sub-action. More in the definition below.
+Every broadcast has to have a defined `tasks` parameter with a well-formatted JSON object. Tasks usually have other parameters. In most cases, it is `action` parameter that defined the sub-action. More in the definition below.
 
-Every single task may have defined only single `action` parameter with additional extra parameters. List below display all available `tasks` and it's possible `actions`.
+Every single task may have defined only a single `action` parameter with additional extra parameters. The list below displays all available `tasks` and their possible `actions`.
 
 ## Tasks
 
@@ -30,7 +30,7 @@ Just hide the current active dashboard. Nothing happens if no dashboard is activ
 
 * `value: "[name]"`
 
-Start certain "big" function (from internally defined functions, like these available for functions panel), defined by its unique text ID.
+Start certain "big" function (from internally defined functions, like these available for the functions panel), defined by its unique text ID.
 
 *Possible values*:
 * `altitude_manager` : app altitude manager
@@ -53,6 +53,21 @@ Start certain "big" function (from internally defined functions, like these avai
 * `lat: "Geographic latitude (-90°;90°)"`
 
 Start guide to a certain point defined by name and coordinates.
+
+### `gps_on_off`
+> Locus Map 4.17
+
+* `action: "on"`
+
+Turn on the GNSS unit.
+
+* `action: "off"`
+
+Turn off the GNSS unit.
+
+* `action: "toggle"`
+
+Toggle the state of the GNSS unit.
 
 ### `live_tracking_asamm`
 
@@ -78,6 +93,13 @@ Start custom-based Live tracking, optionally with the certain configuration defi
 
 Stop custom-based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
+### `map_base_active`
+> Locus Map 4.18
+
+* `action: "toggle_last"`
+
+Switch the current map to the previously selected map. So it is easy to toggle between current and previous map.
+
 ### `map_center`
 
 * `action: "on"`
@@ -98,7 +120,7 @@ Toggle map centering.
 * `unit: "[%,dp,px]"` (optional, default: `px`)
 * `keep_centering: "[true/false]"` (optional, default: `false`)
 
-Move map in X-axis direction (`+` => right), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
+Move the map in X-axis direction (`+` => right), by the defined `X` value. Optional units modify `value`. The optional parameter `keep_centering` allows keeping enabled "hold center".
 
 ### `map_move_y`
 
@@ -106,7 +128,7 @@ Move map in X-axis direction (`+` => right), by defined `X` value. Optional unit
 * `unit: "[%,dp,px]"` (optional, default: `px`)
 * `keep_centering: "[true/false]"` (optional, default: `false`)
 
-Move map in Y-axis direction (`+` => bottom), by defined `X` value. Optional units modify `value`. Optional parameter `keep_centering` allows to keep enabled "hold center".
+Move the map in Y-axis direction (`+` => bottom), by the defined `X` value. Optional units modify `value`. The optional parameter `keep_centering` allows keeping enabled "hold center".
 
 ### `map_move_zoom`
 > Locus Map/Classic 4.2/3.53
@@ -128,17 +150,21 @@ optional
 * `keep_centering: "[true/false]"` (optional, default: `false`)
 
 Complex action that is able to move and zoom with the map. It is necessary to follow these conditions:
-* there have to be defined movement, otherwise, the task will fail
+* there has to be defined movement, otherwise, the task will fail
 * use 'move_by' for relative movement with the map or 'move_to' for absolute movement to a certain location
 * change of the zoom is an optional parameter
 * `keep_centering` is also optional and allows keeping enabled "hold center"
 
-Suggestion: do not use for repeated actions (like long-press of hardware button), because there is no guarantee, that the previous task will be 100% finished. For quick relative movement of the map without any delay (useful for repeated long-press calls for example), use `map_move_x` and `map_move_y` actions.
+Suggestion: do not use it for repeated actions (like the long-press of the hardware button), because there is no guarantee, that the previous task will be 100% finished. For quick relative movement of the map without any delay (useful for repeated long-press calls for example), use `map_move_x` and `map_move_y` actions.
+
+### `map_reload_theme`
+> Locus Map 4.18
+
+No parameters are defined here.
+This is a useful method for map theme creators. It allows you to easily refresh the current map with the theme from the disk. So call this right after you upload an updated version of the theme into the app directory and you need to reload it to see changes.
 
 ### `map_rotate`
 > Locus Map/Classic 3.38+
-
-* `action: "on"`
 
 Enable map rotation.
 
