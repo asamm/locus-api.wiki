@@ -323,7 +323,7 @@ Allow toggling recording state. If the recording is `running`, pause it, otherwi
 * `auto_save: [true,false]` (optional)
 * `action_after: "[audio,photo,video]"` (optional)
 
-Add waypoint to the current active recording. Extra parameters are optional and may predefine point `name`, allow to save point automatically and also allows to take an audio/photo/video point directly.
+Add waypoint to the current active recording. Extra parameters are optional and may predefine point `name`, allow to save point automatically and also allows to take an audio/photo/video point directly. In the case `auto_save` is enabled, `action_after` is ignored.
 
 ### `weather`
 > Locus Map 4.15+
