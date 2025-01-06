@@ -219,6 +219,10 @@ Start the "Navigate to" screen to a certain pre-set point defined by name and co
 ### `navigation`
 > Locus Map/Classic 3.51+
 
+* `action: "nearest_point"`
+
+Find the nearest point along the active route and set it as the current navigation target.
+
 * `action: "recalculate"`
 
 Recalculate current active navigation.
