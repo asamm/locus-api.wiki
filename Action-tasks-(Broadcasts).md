@@ -338,6 +338,7 @@ Add waypoint to the current active recording. Extra parameters are optional and 
 ### `weather`
 > Locus Map 4.15+
 
+* `action: "start"`
 * `lon: "Geographic longitude (-180°;180°)"` (optional)
 * `lat: "Geographic latitude (-90°;90°)"` (optional)
 
