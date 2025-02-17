@@ -1,14 +1,14 @@
 ## Basic information
 
-[Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between its own components) piece of information bundled in the [Intent] object. The mechanism of how are data send is called broadcasting.
+[Android Broadcasts](https://developer.android.com/guide/components/broadcasts) is a mechanism through which applications in Android communicate. One application may send to second (or also internally between its own components) piece of information bundled in the [Intent] object. The mechanism of how are data sent is called broadcasting.
 
-[Samples](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts)#samples) at bottom.
+[Samples](https://github.com/asamm/locus-api/wiki/Action-tasks-(Broadcasts)#samples) at the bottom.
 
 ## How to
 
 Locus Map since version 3.31 supports the new bunch of commands, that are received as Broadcast intent with defined tasks & actions to do. 
 
-Every broadcast has to have a defined `tasks` parameter with a well-formatted JSON object. Tasks usually have other parameters. In most cases, it is `action` parameter that defined the sub-action. More in the definition below.
+Every broadcast has to have a defined `tasks` parameter with a well-formatted JSON object. Tasks usually have other parameters. In most cases, it is the `action` parameter that defines the sub-action. More in the definition below.
 
 Every single task may have defined only a single `action` parameter with additional extra parameters. The list below displays all available `tasks` and their possible `actions`.
 
@@ -18,19 +18,23 @@ Every single task may have defined only a single `action` parameter with additio
 > Locus Map/Classic 3.38+
 
 * `action: "on"`
-* `name: "Name of dashboard"`
+* `name: "Name of the dashboard"`
 
-Display dashboard defined by its name over the main map screen.
+Display the dashboard defined by its name over the main map screen.
 
 * `action: "off"`
 
 Just hide the current active dashboard. Nothing happens if no dashboard is active.
 
+* `action: "toggle"`
+
+(Locus Map 4.28+), toggle the visibility of the last selected dashboard.
+
 ### `function`
 
 * `value: "[name]"`
 
-Start certain "big" function (from internally defined functions, like these available for the functions panel), defined by its unique text ID.
+Start certain "big" functions (from internally defined functions, like these available for the functions panel), defined by their unique text ID.
 
 *Possible values*:
 * `altitude_manager` : app altitude manager
@@ -74,24 +78,24 @@ Toggle the state of the GNSS unit.
 * `action: "start"`
 * `name: "Name of configuration"`
 
-Start Asamm based Live tracking defined by "profile ID" identification. Value is visible in the app UI, in the detail of the tracking profile at the bottom.
+Start Asamm-based Live tracking defined by "profile ID" identification. Value is visible in the app UI, in the detail of the tracking profile at the bottom.
 
 * `action: "stop"`
 * `name: "Name of configuration"` (optional)
 
-Stop Asamm based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+Stop Asamm-based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
 
 ### `live_tracking_custom`
 
 * `action: "start"`
 * `name: "Name of configuration"` (optional)
 
-Start custom-based Live tracking, optionally with the certain configuration defined by `name` (won't start if named configuration does not exist).
+Start custom-based Live tracking, optionally with the certain configuration defined by `name` (won't start if the named configuration does not exist).
 
 * `action: "stop"`
 * `name: "Name of configuration"` (optional)
 
-Stop custom-based Live tracking, optionally with the certain configuration defined by `name` (won't stop if named configuration is not running).
+Stop custom-based Live tracking, optionally with the certain configuration defined by `name` (won't stop if the named configuration is not running).
 
 ### `map_center`
 
@@ -180,6 +184,8 @@ This is a useful method for map theme creators. It allows you to easily refresh 
 
 ### `map_rotate`
 > Locus Map/Classic 3.38+
+
+* `action: "on"`
 
 Enable map rotation.
 
