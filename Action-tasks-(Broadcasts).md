@@ -111,6 +111,21 @@ Disable map centering.
 
 Toggle map centering.
 
+### `map_hold_center`
+> Locus Map 4.28
+
+* `action: "on"`
+
+Enable hold map center functionality.
+
+* `action: "off"`
+
+Disable hold map center functionality.
+
+* `action: "toggle"`
+
+Toggle hold map center functionality.
+
 ### `map_layer_base`
 > Locus Map 4.18
 
